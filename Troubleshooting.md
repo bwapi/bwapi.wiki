@@ -9,6 +9,6 @@ it is strongly recommended that you refer to the tutorial on using other compile
 
 
 ### Error: This application has failed to start because the application configuration is incorrect. Reinstalling the application may fix this problem. (14001)
-If you only wish to run BWAPI in RELEASE mode, then simply ignore this error. All required RELEASE runtime files are included with the BWAPI installer.
+If you only wish to run BWAPI in `RELEASE` mode, then simply ignore this error. All required `RELEASE` runtime files are included with the BWAPI installer.
 
-If you wish to run the DEBUG version, then you must install [Visual C++ 2010 Express Edition](http://www.microsoft.com/visualstudio/eng/downloads#d-2010-express).
+If you wish to run the `DEBUG` version, then you must install [Visual C++ 2010 Express Edition](http://www.microsoft.com/visualstudio/eng/downloads#d-2010-express).
