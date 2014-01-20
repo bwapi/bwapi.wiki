@@ -15,7 +15,7 @@ This page contains a list of works that BWAPI has been used for in academia. (Cu
   12. [Applying Reinforcement Learning to Small Scale Combat in the Real-Time Strategy Game StarCraft:Broodwar](http://geneura.ugr.es/cig2012/papers/paper44.pdf)
   13. [ASPIRE Adaptive strategy prediction in a RTS environment](https://bora.uib.no/handle/1956/5976)
   14. [Asymmetric potential fields: Implementation of Asymmetric Potential Fields in Real Time Strategy Game](http://www.netlearning2002.org/fou/cuppsats.nsf/all/991f54e9394c4dbec125786300787c9b/$file/MCS-2011-05.pdf)
-  15. [??t???µ? d?µ??????a ta?t???? µ???? se ?a????d?a St?at?????? ??a?µat???? ?????? µe ???s? ?e???e???????](http://vivliothmmy.ee.auth.gr/2032/)
+  15. [Αυτόνομη δημιουργία τακτικών μάχης σε Παιχνίδια Στρατηγικής Πραγματικού Χρόνου με χρήση Νευροεξέλιξης](http://vivliothmmy.ee.auth.gr/2032/)
   16. [Bayesian Networks for Micromanagement Decision Imitation in the RTS Game Starcraft](http://link.springer.com/chapter/10.1007/978-3-642-37798-3_38)
   17. [Behavior Learning-Based Testing of Starcraft Competition Entries](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE11/paper/viewFile/4045/4422)
   18. [Behaviour Oriented Design for Real-Time-Strategy Games](http://www.cs.bath.ac.uk/~jjb/ftp/GaudlFDG13.pdf)
