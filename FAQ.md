@@ -1,7 +1,5 @@
 This page contains answers to frequent questions.
  
-<wiki:toc max_depth="1" />
- 
 ## Will there be an API like this for Starcraft II? 
  
   The BWAPI team is not interested in developing an API for [Starcraft II](http://www.battle.net/sc2/). Some reasons are listed below.
@@ -48,6 +46,7 @@ This page contains answers to frequent questions.
 ## Where is Heal Move?
 
 You can HealMove by using either of the following calls;
-
-    pUnit->attack(position);
-    pUnit->useTech(TechTypes::Healing, position);
+```cpp
+pUnit->attack(position);
+pUnit->useTech(TechTypes::Healing, position);
+```
