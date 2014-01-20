@@ -1,6 +1,6 @@
 This page contains a list of works that BWAPI has been used for in academia. (Currently not categorized)
 
-= Papers/Dissertations/Reports/Projects/etc =
+## Papers/Dissertations/Reports/Projects/etc ##
   1. [A Bayesian Model for Opening Prediction in RTS Games with Application to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/OpeningPrediction_proceedings.pdf)
   2. [A Bayesian Model for Plan Recognition in RTS Games applied to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/AIIDE_11_RC1.pdf)
   3. [A Bayesian Model for RTS Units Control applied to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/BayesianUnit.pdf)
