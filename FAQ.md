@@ -43,6 +43,8 @@ This page contains answers to frequent questions.
   Default team names are also called "Force #" by Starcraft. In addition, players in the same Force are not necessarily allies, and thus not
   part of the same team.
 
+![In-game forces](forces.gif)
+
 ## Where is Heal Move?
 
 You can HealMove by using either of the following calls;
