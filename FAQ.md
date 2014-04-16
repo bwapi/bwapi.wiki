@@ -17,13 +17,14 @@ This page contains answers to frequent questions.
  
 ## Should I Make an AI DLL Module or an AI Client Program? 
   It is completely up to you. Each type has advantages and disadvantages. If you are a beginner, the DLL module is recommended.
-  ### DLL Module
-    * Low overhead
-    * Most functional
-    * Must compile with Visual C++
-  ### Client Program
-    * Can use any compiler
-    * Prevents potential cheating (unable to read memory from another process)
+
+### DLL Module
+  * Low overhead
+  * Most functional
+  * Must compile with Visual C++
+### Client Program
+  * Can use any compiler
+  * Prevents potential cheating (unable to read memory from another process)
 
 ## Why use Visual Studio? 
   The BWAPI uses Visual C++ for its friendly interface and powerful debugger. Users that are new to BWAPI or C++ can simply download the Integrated Developer 
@@ -32,7 +33,7 @@ This page contains answers to frequent questions.
 
 ## Can I use another compiler? 
   You can only use another compiler for a Client AI. Compiling AI DLL Modules to be loaded by BWAPI directly, or even BWAPI itself can only result in 
-  incompatibilities with modules compiled in Visual C++. This is because in the C++ standard, virtual functions are *implementation defined*.
+  incompatibilities with modules compiled in Visual C++. This is because maybe elements of the C++ standard are *implementation defined*, including structure of stl containers and implementation of virtual functions.
 
 ## Is the API thread-safe? 
   No. The API is not thread safe. Adding thread-safety to the API will only add unnecessary overhead. If you want your bot to use the API in a 
@@ -48,7 +49,7 @@ This page contains answers to frequent questions.
 ## Where is Heal Move?
 
 You can HealMove by using either of the following calls;
-```cpp
+~~~{.cpp}
 pUnit->attack(position);
 pUnit->useTech(TechTypes::Healing, position);
-```
+~~~
