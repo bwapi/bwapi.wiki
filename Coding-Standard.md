@@ -1,5 +1,4 @@
-# Coding Standard
-[TOC]
+This page contains the coding standards that the BWAPI project is using.
 
 ## Spacing
 Spacing is important. Don't be afraid of spacing.
