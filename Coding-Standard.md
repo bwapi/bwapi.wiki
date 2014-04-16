@@ -1,6 +1,9 @@
-This page contains the coding standards that the BWAPI project is using.
+# Developing BWAPI {#develop}
+[TOC]
 
-## Spacing
+# Coding Standards {#dev-coding}
+
+## Spacing {#dev-code-spacing}
 Spacing is important. Don't be afraid of spacing.
 
   1. Use double-spaces instead of tabs. You should be able to convert tabs to spaces automatically in your editor's settings. Spaces will ensure that code will always be aligned correctly regardless of tab settings.
@@ -29,7 +32,7 @@ if ( Broodwar->canMake(UnitTypes::Terran_Marine, builder) )
   reservedMinerals = -UnitTypes::Terran_Marine.mineralPrice();
 ~~~
 
-## Formatting
+## Formatting {#dev-code-format}
 1. Use [ANSI style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces.
 2. Break up large single-line if statements to be multi-line if statements.
 3. Format constructor initializer lists as follows.
@@ -45,7 +48,7 @@ Player::Player()
 }
 ~~~
 
-## Naming
+## Naming {#dev-code-names}
   1. Try to use meaningful names. If a variable name cannot be resolved by another project member, then the variable needs to be renamed.
   2. In local looping scopes, single-letter variable names are generally used as follows:
     - `b` for Bullet
@@ -59,12 +62,12 @@ Player::Player()
   5. Use [upper Camel Case](http://en.wikipedia.org/wiki/CamelCase) for class names and namespaces. Do not use underscores in class names. Instead put it inside of a namespace.
   6. Enumerations should be in [upper Camel Case](http://en.wikipedia.org/wiki/CamelCase).
 
-## Hacking
+## Hacking {#dev-code-hacking}
   1. Offsets should be in hexadecimal, and all offsets are to be separate from the coding itself. Example: `0x00408CF0`
   2. Avoid using inline assembly unless it is impossible to do so.
   3. Perform version checking before making code patches, to ensure that BWAPI is compatible with all versions of Starcraft: Broodwar.
 
-## Documentation
+## Documentation {#dev-code-docs}
   1. Documentation should follow [Doxygen](http://www.stack.nl/~dimitri/doxygen/) style formatting.
   2. Use the triple slash (`///`) format to ensure that the documentation displays correctly in Microsoft Visual Studio's intellisense tooltips.
   3. Use `@` for doxygen commands.
@@ -94,7 +97,7 @@ Examples of documentation
 virtual bool isVisible(Player* player = nullptr) const = 0;
 ~~~
     
-## Language Features
+## Language Features {#dev-code-lang}
   1. Use the new `nullptr` keyword instead of `NULL`. This is to conform with the new standard.
   2. Create move constructors if appropriate (especially when memory allocation is involved). This is to improve performance.
   3. Use the `const` keyword where appropriate.

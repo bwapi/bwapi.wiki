@@ -1,20 +1,15 @@
-This page contains information for developers who wish to enhance and contribute to BWAPI.
+# Developing BWAPI {#develop}
+[TOC]
 
-# Modifying BWAPI
-
-
-# Running BWAPI Tests
+# Creating a Release {#dev-release}
 
 
-# Generating the BWAPI Installer
-
-
-# Generating Documentation (Any OS)
-### Requirements
+## Generating Documentation (Any OS) {#dev-gen-doc}
+### Requirements {#dev-gen-doc-req}
 * [Doxygen](http://www.stack.nl/~dimitri/doxygen/) (1.8.6 or newer)
 * [Graphviz](http://www.graphviz.org/) (For prettier diagrams)
 
-### Instructions
+### Instructions {#dev-gen-doc-instruct}
 1. Navigate to `bwapi/Documentation`.
 2. Run the `doxygen` application/command.
 
