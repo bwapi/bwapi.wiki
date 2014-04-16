@@ -23,6 +23,7 @@
   * Low overhead
   * Most functional
   * Must compile with Visual C++
+
 ## Client Program {#faq-client}
   * Can use any compiler
   * Prevents potential cheating (unable to read memory from another process)
