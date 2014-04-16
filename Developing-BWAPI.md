@@ -1,3 +1,14 @@
+This page contains information for developers who wish to enhance and contribute to BWAPI.
+
+# Modifying BWAPI
+
+
+# Running BWAPI Tests
+
+
+# Generating the BWAPI Installer
+
+
 # Generating Documentation (Any OS)
 ### Requirements
 * [Doxygen](http://www.stack.nl/~dimitri/doxygen/) (1.8.6 or newer)
