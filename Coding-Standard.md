@@ -1,3 +1,6 @@
+# Coding Standard
+[TOC]
+
 ## Spacing
 Spacing is important. Don't be afraid of spacing.
 
@@ -8,7 +11,7 @@ Spacing is important. Don't be afraid of spacing.
   5. Put a space after a comma.
 
 Examples of spacing
-```cpp
+~~~{.cpp}
 // bad, can't tell if assignment is a typo, and
 // there is a space between the member function and its parameters
 if(Broodwar->canMake (UnitTypes::Terran_Marine, builder))
@@ -25,13 +28,14 @@ reservedMinerals = -UnitTypes::Terran_Marine.mineralPrice();
 // good, alternative spacing style for if statements
 if ( Broodwar->canMake(UnitTypes::Terran_Marine, builder) )
   reservedMinerals = -UnitTypes::Terran_Marine.mineralPrice();
-```
+~~~
+
 ## Formatting
 1. Use [ANSI style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces.
 2. Break up large single-line if statements to be multi-line if statements.
 3. Format constructor initializer lists as follows.
 
-```cpp
+~~~{.cpp}
 Player::Player()
 :unitCount(0)
 ,pFirstUnit(NULL)
@@ -40,7 +44,7 @@ Player::Player()
 {
   // additional constructor code
 }
-```
+~~~
 
 ## Naming
   1. Try to use meaningful names. If a variable name cannot be resolved by another project member, then the variable needs to be renamed.
@@ -75,7 +79,7 @@ Player::Player()
   11. If a piece of code is incomplete or temporary, then label it as such.
   
 Examples of documentation
-```cpp
+~~~{.cpp}
 /// Retrieves the visibility state of the Bullet.
 ///
 /// @param player (optional)
@@ -89,7 +93,7 @@ Examples of documentation
 ///
 /// @returns true If the Bullet is visible to the specified player, and false otherwise.
 virtual bool isVisible(Player* player = nullptr) const = 0;
-```
+~~~
     
 ## Language Features
   1. Use the new `nullptr` keyword instead of `NULL`. This is to conform with the new standard.
