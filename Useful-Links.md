@@ -15,3 +15,7 @@ Various venues host remote competitive AI competitions that allow developers fro
 3. [http://sscaitournament.com/](Student StarCraft AI (SSCAI) Tournament)
 4. [http://scmai.hackcraft.sk/](StarCraft Micro AI (SMAI) Tournament)
 5. All bots ladder: [http://bots-stats.krasi0.com](http://bots-stats.krasi0.com)
+***
+# Other links
+1. [A list of current actively maintained bots ](https://docs.google.com/spreadsheet/ccc?key=0AgVJe-WqYP5LdFBwLVhrNFhBODFZNFVNdS11bFl4enc&usp=sharing#gid=0)
+2. [In-game auto screen repositioning depending on the current game play action](https://github.com/krasi0/BwapiAutoObs)
