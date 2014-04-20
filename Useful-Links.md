@@ -10,7 +10,7 @@ Various venues host remote competitive AI competitions that allow developers fro
 ***
 # Other links
 
-1. [A list of current actively maintained bots ](https://docs.google.com/spreadsheet/ccc?key=0AgVJe-WqYP5LdFBwLVhrNFhBODFZNFVNdS11bFl4enc&usp=sharing#gid=0) (**NB: This is a publicly maintained list!!! After download, SCAN for viruses!**)
+1. [A list of current actively maintained bots ](http://goo.gl/QB1zjK) (**NB: This is a publicly maintained list!!! After download, SCAN for viruses!**)
 2. [In-game auto screen repositioning depending on the current game play action](https://github.com/krasi0/BwapiAutoObs)
 
 ***
