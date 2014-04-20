@@ -14,4 +14,4 @@ Various venues host remote competitive AI competitions that allow developers fro
 2. [http://cilab.sejong.ac.kr/sc_competition/](IEEE Conference on Computational Intelligence and Games (CIG))
 3. [http://sscaitournament.com/](Student StarCraft AI (SSCAI) Tournament)
 4. [http://scmai.hackcraft.sk/](StarCraft Micro AI (SMAI) Tournament)
-5. All bots ladder: [bots-stats.krasi0.com](bots-stats.krasi0.com)
+5. All bots ladder: [http://bots-stats.krasi0.com](http://bots-stats.krasi0.com)
