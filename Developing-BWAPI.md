@@ -36,7 +36,7 @@
 
 Documentation should be created in `bwapi/Release_Binary/documentation` and ready for packaging. The generated log messages should contain no errors.
 
-## Building Installer {#dev-install}
+## Building Installer (Windows) {#dev-install}
 In order to build the installer, you must first complete the Building Binaries and Generating Documentation steps.
 
 ### Requirements {#dev-install-req}
