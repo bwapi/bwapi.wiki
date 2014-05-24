@@ -1,16 +1,22 @@
 # Developing BWAPI {#develop}
 [TOC]
 
+# Prerequisites
+* [Git](http://git-scm.com/downloads) (Ensure git is part of your PATH variable)
+
+
 # Creating a Release {#dev-release}
 ## Building Binaries (Windows) {#dev-bin}
 ### Requirements {#dev-bin-req}
-* [Git](http://git-scm.com/downloads) (Ensure git is part of your PATH environment)
 * [Visual C++ 2010 Express](http://www.visualstudio.com/downloads/download-visual-studio-vs)
 
+### Instructions {#dev-bin-inst}
+1. Open the project solution in Visual C++ 2010 Express.
+2. Ensure that you have permission to write to the `Starcraft` directory. This can be done by modifying the permissions of the directory or installing the program in the user space.
+3. Build for both `DEBUG` and `RELEASE`.
 
 ## Generating Documentation (Any OS) {#dev-gen-doc}
 ### Requirements {#dev-gen-doc-req}
-* [Git](http://git-scm.com/downloads)
 * [Doxygen](http://www.stack.nl/~dimitri/doxygen/) (1.8.6 or newer)
 * [Graphviz](http://www.graphviz.org/) (For prettier diagrams)
 * [Python](https://www.python.org/) *optional* (For one-command generation)
