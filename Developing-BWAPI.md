@@ -25,13 +25,25 @@
 
 #### With Python {#dev-gen-doc-instruct-py}
 1. Navigate to `bwapi/Documentation`.
-2. Run `python generate.py`
+2. Change the version information in `Doxyfile`.
+3. Run `python generate.py`
 
 #### Without Python {#dev-gen-doc-instruct-npy}
 1. Navigate to `bwapi/Documentation`.
 2. Run `git clone git@github.com:bwapi/bwapi.wiki.git` (or pull updates into the repository)
-3. Run `doxygen`.
+3. Change the version information in `Doxyfile`.
+4. Run `doxygen`.
 
 Documentation should be created in `bwapi/Release_Binary/documentation` and ready for packaging. The generated log messages should contain no errors.
 
 ## Building Installer {#dev-install}
+In order to build the installer, you must first complete the Building Binaries and Generating Documentation steps.
+
+### Requirements {#dev-install-req}
+* [Inno Setup](http://www.jrsoftware.org/isdl.php) (Get the QuickStart package with Inno Script Studio)
+
+### Instructions {#dev-install-ins}
+1. Navigate to `bwapi/Installer`.
+2. Open `installer.iss`.
+3. Change the version information.
+4. Click on `Project` and go to `Compile`.
