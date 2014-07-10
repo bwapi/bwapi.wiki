@@ -9,6 +9,7 @@ This page contains a list of works that BWAPI has been used for in academia. (Cu
   * [A Data-Driven Approach for Resource Gathering in Real-Time Strategy Games](http://dl.acm.org/citation.cfm?id=2188808)
   * [A Dataset for StarCraft AI and an Example of Armies Clustering](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE12/paper/viewFile/5513/5737)
   * [A Particle Model for State Estimation in Real-Time Strategy Games](http://users.soe.ucsc.edu/~%20bweber/pubs/weber_aiide11.pdf)
+  * [A Survey of Real-Time Strategy Game AI Research and Competition in StarCraft](http://pagesperso.lina.univ-nantes.fr/~richoux-f/publications/tciaig13.pdf)
   * [Adaptive Strategy Decision Mechanism for StarCraft AI](http://link.springer.com/chapter/10.1007/978-3-642-17913-6_7)
   * [Agent-Oriented Programming Framework Design for Real-Time Strategy AI](http://bwmas.googlecode.com/hg-history/5967034349d2128c562f87e4f91bf537d5d1704c/scbwai/ProxyBot-2.6.1/ProxyBot/docs/AAAI_Format/AuthorKit/Aiide2010RoughDraft.pdf)
   * [An Improved Dataset and Extraction Process for StarCraft AI](http://www.aaai.org/ocs/index.php/FLAIRS/FLAIRS14/paper/viewFile/7867/7846)
