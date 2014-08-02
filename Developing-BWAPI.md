@@ -8,10 +8,10 @@
 # Creating a Release {#dev-release}
 ## Building Binaries (Windows) {#dev-bin}
 ### Requirements {#dev-bin-req}
-* [Visual C++ 2010 Express](http://www.visualstudio.com/downloads/download-visual-studio-vs)
+* [Microsoft Visual Studio Express 2013 for Windows Desktop](http://www.microsoft.com/en-us/download/details.aspx?id=40787) *(Note: Must say __DESKTOP__)*
 
 ### Instructions {#dev-bin-inst}
-1. Open the project solution in Visual C++ 2010 Express.
+1. Open the project solution in Visual Studio.
 2. Ensure that you have permission to write to the `Starcraft` directory. This can be done by modifying the permissions of the directory or installing the program in the user space.
 3. Build for both `DEBUG` and `RELEASE`.
 
