@@ -48,6 +48,8 @@ This page contains a list of works that BWAPI has been used for in academia. (Cu
   * [Opponent Modeling and Strategic Reasoning in the Real-time Strategy Game Starcraft](http://urn.kb.se/resolve?urn=urn:nbn:no:ntnu:diva-18449)
   * [Optimizing Micro-Management in RTS Games](http://emotion.inrialpes.fr/people/synnaeve/index_files/gameaiconf.pdf)
   * [Organization in AI design for real-time strategy games](http://www.montefiore.ulg.ac.be/~fsafadi/paper.pdf)
+  * [Predicting Opponent’s Production in Real-Time
+Strategy Games with Answer Set Programming](http://agents.fel.cvut.cz/~certicky/files/publications/tciaig2014.pdf)
   * [Potential-Field Based navigation in in StarCraft](http://www.bth.se/fou/forskinfo.nsf/alfs/123430edd41f2a41c1257acb00388ce0)
   * [Reactive Planning Idioms for Multi-Scale Game AI](http://users.soe.ucsc.edu/~%20bweber/pubs/weber_cig2010.pdf)
   * [Reinforcement Learning for the StarCraft RealTime Strategy Game](http://www.cs.york.ac.uk/library/proj_files/2012/MScComp/lc925/FinalReport-lizhouChen.pdf)
