@@ -29,6 +29,8 @@ This page contains a list of works that BWAPI has been used for in academia. (Cu
   * [Decentralized and Emergent NPC Coordination using Behavior Trees](https://dspace.ist.utl.pt/bitstream/2295/1241178/1/Dissertacao.pdf)
   * [Developing Game AI for the Real-Time Strategy Game Starcraft](http://skemman.is/is/stream/get/1946/9882/22934/1/Final_Report.pdf)
   * [Emergent Tactical Formation Using Genetic Algorithm in Real-Time Strategy Games](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6120766&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6120766)
+  * [Evolving Swarm Intelligence for Task Allocation in a Real Time Strategy Game]
+(http://www.sbgames.org/sbgames2014/files/papers/computing/full/302-computingfullpages.pdf)
   * [Fuzzy Case-Based Reasoning for Managing Strategic and Tactical Reasoning in Starcraft](http://dl.acm.org/citation.cfm?id=2178208)
   * [Implementation of Asymmetric Potential Fields in Real Time Strategy Game](http://www.bth.se/fou/cuppsats.nsf/6753b78eb2944e0ac1256608004f0535/991f54e9394c4dbec125786300787c9b?OpenDocument)
   * [Implementing a Wall-In Building Placement in StarCraft with Declarative Programming](http://arxiv.org/abs/1306.4460)
