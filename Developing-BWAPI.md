@@ -1,7 +1,7 @@
 # Developing BWAPI {#develop}
 [TOC]
 
-# Prerequisites
+# Prerequisites {#dev-prereq}
 * [Git](http://git-scm.com/downloads) (Ensure git is part of your PATH variable)
 
 
