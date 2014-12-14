@@ -10,13 +10,13 @@ Various venues host remote competitive AI competitions that allow developers fro
 4. [StarCraft Micro AI (SMAI) Tournament](http://scmai.hackcraft.sk/)
 5. All bots ladder: [http://bots-stats.krasi0.com](http://bots-stats.krasi0.com)
 
-***
+
 ## Other links {#other}
 
 1. [A list of current actively maintained bots ](http://goo.gl/QB1zjK) (NB: If you want to add your bot to the list, contact me at `krasi[put tripple zero here] at gmail` or open an issue on the Github project page.)
 2. [In-game auto screen repositioning depending on the current game play action](https://github.com/krasi0/BwapiAutoObs)
 
-***
+
 ## Important links {#important}
 1. Project Page: [https://github.com/bwapi](https://github.com/bwapi)
 2. Documentation: [http://bwapi.github.io/](http://bwapi.github.io/)
