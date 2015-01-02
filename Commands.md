@@ -17,8 +17,7 @@ This list contains commands that are available in both `RELEASE` and `DEBUG` mod
 | `/nogui`      | Toggles the display of Starcraft's Graphical User Interface (GUI).
 | `/wmode`      | Toggles the display between windowed mode and fullscreen mode.
 | `/grid`       | Toggles the display of the tile grid.
-| `/record`     | Begins video recording. Should only use in BWAPI windowed mode.
-| `/stoprecord` | Stops video recording.
+| `/fps`        | Toggles the FPS display.
 
 ## Debug Commands {#cmd-debug}
 This list contains commands that are only available in `DEBUG` mode.
@@ -26,13 +25,11 @@ This list contains commands that are only available in `DEBUG` mode.
 | Command      | Description
 |:-------------|:-----
 | `/latency`   | A test that displays results from the latency commands.
-| `/dlgdebug`  | A test for the BW::Dialog class usage.
 | `/pathdebug` | Toggles debugging of BW-level pathfinding.
 | `/unitdebug` | Toggles debugging of BW-level unit data.
-| `/test`      | Used for quickly testing various temporary things.
-| `/resize`    | Sets the unfinished resolution hack display resolution to 1024x768.
 | `/hud`       | Toggles the display of the HUD (minimap/buttons/stats GUI).
-
+| `/resize`    | Sets the unfinished resolution hack display resolution to 1280x720.
+| `/test`      | Used by developers for testing various things.
 
 ## Hotkeys {#hotkeys}
 | Hotkey        | Description
@@ -89,7 +86,7 @@ The following commands only work when watching a replay. The show commands enabl
 
 ## Command Line Options {#cmd-cmdline}
 The following commands can be passed to StarCraft: BroodWar via command-line.
-In addition to these, any cheat codes, specifically the `ophelia` level skipping code, can also be passed to the command line.
+In addition to these, any cheat codes, specifically the `ophelia` level skipping code, can also be passed to the command line to start the game in that level.
 
 | Command     | Description
 |:------------|:----------
