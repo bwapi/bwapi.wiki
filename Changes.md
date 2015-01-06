@@ -3,21 +3,26 @@
 
 Latest {#current}
 ==============================
-[commit](https://github.com/bwapi/bwapi/commit/fe18f08ac4bd4e954ab2b6c5a740f964b65751e1)
+[commit](https://github.com/bwapi/bwapi/commit/47777d2b353f8471cdc5960ef6ed4ddb34520d9a)
 
 Project Changes:
  * BWAPI has migrated from Google Code to GitHub.
  * BWAPI now uses Visual C++ 2013 Express for Windows Desktop.
  * The project now has an automated build server.
+ * BWAPILib and BWAPIClient are now bundled with the installer so users can compile their AI under a different compiler.
  
 Enhancements:
  * Starcraft can now load BWAPI's custom network providers (Direct IP and Local PC) without using BWAPI.
  * Added a `seed_override` option to the configuration, allowing users to fix the random seed at the start of a game (including multi-player).
  * Multiple instances can now be executed without having to run a patcher.
+ * Added a `speed_override` option to the configuration, allowing users to prevent bots they don't own the source to from changing the speed.
+ * Added constants BWAPI::SHIELD_REGEN_RATE, BWAPI::ENERGY_REGEN_RATE, and BWAPI::LIFE_REGEN_RATE.
+ * BWAPI::Game::canBuildHere now checks addon placement from the top left of the builder's type rather than from the addon's type.
 
 Regressions:
  * The video commands have been removed.
  * The `Vectorset` container has been removed and replaced with `std::unordered_set`.
+ * Removed a feature that changed the game speed when the window was minimized.
  
 Documentation:
  * Types are now documented with information, visuals, and external references to Liquipedia, Staredit Network, Wikia, and Blizzard's Starcraft Compendium.
@@ -39,7 +44,8 @@ Bug Fixes:
  * Fixed missing names and typos for various BWAPI::Orders.
  * Fixed a bug where `BWAPI::Player::isObserver` would return `true` in some @UMS maps.
  * Fixed an issue where drawing text would cut off at 256 characters. It is now extended to 1024.
-
+ * Fixed a bug where BWAPI::Position could be initialized incorrectly when doing position arithmetic.
+ * Fixed several issues with BWAPI::Game::canBuildHere.
 
 BWAPI 4.0.1 Beta (r4453) {#changes_401b}
 ==============================
