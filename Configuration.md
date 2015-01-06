@@ -149,6 +149,7 @@ As of right now there are no special holiday settings so this option currently d
 
 ### shared_memory {#config-sharedmem}
 This is specifically used to disable shared memory (BWAPI Server) as a workaround for a bug in the Windows Emulator "WINE".
+
 Value | Description
 ------|------------
 ON  | BWAPI Server is enabled.
