@@ -1,5 +1,5 @@
 # Useful Links {#ulink}
-[TOC]
+Research papers: http://www.broodwarai.com/forums/viewtopic.php?f=9&t=1216
 
 # Competitions {#ulink-comp}
 Various venues host remote competitive AI competitions that allow developers from around the world to participate. These venues are often held annually and will sometimes offer prizes to the winners. It is also a great way to test your bot's capabilities.
