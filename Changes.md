@@ -1,9 +1,9 @@
 # Changes {#changesTop}
 [TOC]
 
-Latest {#current}
+BWAPI 4.1.0 Beta {#changes_410b}
 ==============================
-[commit](https://github.com/bwapi/bwapi/commit/def384d0027f0526aa6ab99eb7f351fa3892afd9)
+[branch](https://github.com/bwapi/bwapi/tree/v4.1.0-Beta-branch) - [release](https://github.com/bwapi/bwapi/releases/tag/v4.1.0-Beta)
 
 Project Changes:
  * BWAPI has migrated from Google Code to GitHub.
