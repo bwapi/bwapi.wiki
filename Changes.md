@@ -6,7 +6,7 @@ Unreleased Changes {#changes_unreleased}
 Bug Fixes:
  * Removed an accidental debug string left in BWAPI::Game::getBuildLocation.
  * Fixed a buffer overflow when accessing start locations. Also fixes `DEBUG` mode for client modules.
- * Fixed an issue where BWAPI::Game::canMake would return true if the player did not have enough supply to create BWAPI::UnitTypes::Zerg_Zergling or BWAPI::UnitTypes::Zerg_Scourge.
+ * Fixed an issue where BWAPI::Game::canMake would return true if the player did not have enough supply to create @Zerglings or @Scourges.
  * Fixed a bug where a BWAPI::EventType::UnitComplete event would be triggered on unit creation for client modules.
 
 BWAPI 4.1.0 Beta {#changes_410b}
