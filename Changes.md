@@ -1,9 +1,17 @@
 # Changes {#changesTop}
 [TOC]
 
+Unreleased Changes {#changes_unreleased}
+==============================
+Bug Fixes:
+ * Removed an accidental debug string left in BWAPI::Game::getBuildLocation.
+ * Fixed a buffer overflow when accessing start locations. Also fixes `DEBUG` mode for client modules.
+ * Fixed an issue where BWAPI::Game::canMake would return true if the player did not have enough supply to create BWAPI::UnitTypes::Zerg_Zergling or BWAPI::UnitTypes::Zerg_Scourge.
+ * Fixed a bug where a BWAPI::EventType::UnitComplete event would be triggered on unit creation for client modules.
+
 BWAPI 4.1.0 Beta {#changes_410b}
 ==============================
-[branch](https://github.com/bwapi/bwapi/tree/v4.1.0-Beta-branch) - [release](https://github.com/bwapi/bwapi/releases/tag/v4.1.0-Beta)
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.1.0-Beta)
 
 Project Changes:
  * BWAPI has migrated from Google Code to GitHub.
@@ -53,6 +61,8 @@ Bug Fixes:
 
 BWAPI 4.0.1 Beta (r4453) {#changes_401b}
 ==============================
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.0.1-Beta)
+
 Changes:
  * All interface pointers are now hidden. Instead of `Unit*` you will now just use `Unit`. This will require a "Replace in Files" operation to convert existing sources.
  * The installer now prompts the user to locate the Starcraft installation directory if it is not found.
@@ -166,6 +176,8 @@ Bug Fixes:
 
 BWAPI 3.7.4 (r4160) {#changes_374}
 ==============================
+[release](https://github.com/bwapi/bwapi/releases/tag/v3.7.4)
+
 Changes/Additions:
  * The Random race feature has been corrected and re-enabled. Players who chose Random will have their race displayed as Unknown until they are scouted.
  * MPQDraft and Chaoslauncher with its plugins are now included in the release.
