@@ -3,11 +3,16 @@
 
 Unreleased Changes {#changes_unreleased}
 ==============================
+Enhancements:
+ * BWAPI::Game::getAPM now returns updated values every frame instead of every second.
+ * BWAPI::Game::getAPM now synchronizes with game time instead of real time.
+
 Bug Fixes:
  * Removed an accidental debug string left in BWAPI::Game::getBuildLocation.
  * Fixed a buffer overflow when accessing start locations. Also fixes `DEBUG` mode for client modules.
  * Fixed an issue where BWAPI::Game::canMake would return true if the player did not have enough supply to create @Zerglings or @Scourges.
  * Fixed a bug where a BWAPI::EventType::UnitComplete event would be triggered on unit creation for client modules.
+ * Fixed a regression where BWAPI::Game::getAPM returned incorrect values.
 
 BWAPI 4.1.0 Beta {#changes_410b}
 ==============================
