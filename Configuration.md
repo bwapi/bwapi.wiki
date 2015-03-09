@@ -174,6 +174,7 @@ Settings that alter the behaviour of Starcraft.
 
 ### sound {#config-sc-sound}
 Used to override the state of the game's sound engine to gain a small performance boost. Note that muting in-game sound will not disable the sound engine. In-game music and sound effects are still processed, even if muted.
+
 Value | Description
 ------|------------
 ON  | The Starcraft sound engine will be enabled.
