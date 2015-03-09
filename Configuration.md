@@ -127,7 +127,7 @@ ENEMYRACES | The races of all enemy players, each race being represented as a si
 GAMERESULT | The result of the match, either `win` or `loss`. | loss
 
 #### Time Formatting
-Specified by [this function](http://en.cppreference.com/w/cpp/chrono/c/strftime). Make sure to use the dollar sign ($) as a formatting prefix instead.
+Specified by [this function](http://en.cppreference.com/w/cpp/chrono/c/strftime). Make sure to use the dollar sign (`$`) as a formatting prefix instead of `%`.
 
 ### wait_for_min_players {#config-auto-waitmin}
 Number of players to wait for before starting a network game. This includes the BWAPI player. The game will start immediately when it is full.
