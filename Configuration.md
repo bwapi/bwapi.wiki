@@ -124,7 +124,7 @@ ALLYNAMES | The names of all allied players, each truncated to 6 characters. | k
 ALLYRACES | The races of all allied players, each race being represented as a single character. | TZ
 ENEMYNAMES | The names of all enemy players, each truncated to 6 characters. Computer players will have the name `Comp`. | UAlberSkynet
 ENEMYRACES | The races of all enemy players, each race being represented as a single character. | ZP
-GAMERESULT | The result of the match, either `Win` or `Loss`. | Loss
+GAMERESULT | The result of the match, either `win` or `loss`. | loss
 
 #### Time Formatting
 Specified by [this function](http://en.cppreference.com/w/cpp/chrono/c/strftime). Make sure to use the dollar sign ($) as a formatting prefix instead.
