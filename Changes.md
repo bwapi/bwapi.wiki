@@ -6,6 +6,11 @@ Unreleased Changes {#changes_unreleased}
 Enhancements:
  * BWAPI::Game::getAPM now returns updated values every frame instead of every second.
  * BWAPI::Game::getAPM now synchronizes with game time instead of real time.
+ * Improved BWAPI's debug drawing compatibility with other hacks.
+ * Configuration options from `bwapi.ini` are now case insensitive.
+ * Added `RandomTPZ` as a race option to `bwapi.ini`.
+ * Computer players are now known as `Comp` instead of their race-specific in-game names.
+ * Added `%GAMERESULT%` to `save_replay`.
 
 Bug Fixes:
  * Removed an accidental debug string left in BWAPI::Game::getBuildLocation.
@@ -13,6 +18,8 @@ Bug Fixes:
  * Fixed an issue where BWAPI::Game::canMake would return true if the player did not have enough supply to create @Zerglings or @Scourges.
  * Fixed a bug where a BWAPI::EventType::UnitComplete event would be triggered on unit creation for client modules.
  * Fixed a regression where BWAPI::Game::getAPM returned incorrect values.
+ * Fixed a bug where automenu failed to work with some non-english keyboard layouts.
+ * Fixed a bug where BWAPI::EventType::UnitComplete events were not triggered for units after morphing.
 
 BWAPI 4.1.0 Beta {#changes_410b}
 ==============================
