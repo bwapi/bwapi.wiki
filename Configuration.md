@@ -96,6 +96,7 @@ Random | Selecting `Random` from the dropdown.
 RandomTP | Randomly selects either `Terran` or `Protoss`.
 RandomTZ | Randomly selects either `Terran` or `Zerg`.
 RandomPZ | Randomly selects either `Protoss` or `Zerg`.
+RandomTPZ | Randomly selects either `Terran`, `Protoss`, or `Zerg`.
 
 ### enemy_race_# {#config-auto-enemyraceno}
 The race of a specified enemy computer player. Can be any one of the values from `enemy_race`, along with one additional value.
@@ -121,8 +122,9 @@ BOTRACE | The race of the BWAPI Player represented as a single character. | P
 MAP | The name of the map truncated to 16 characters. | Challenger
 ALLYNAMES | The names of all allied players, each truncated to 6 characters. | krasi0Overmi
 ALLYRACES | The races of all allied players, each race being represented as a single character. | TZ
-ENEMYNAMES | The names of all enemy players, each truncated to 6 characters. | UAlberSkynet
+ENEMYNAMES | The names of all enemy players, each truncated to 6 characters. Computer players will have the name `Comp`. | UAlberSkynet
 ENEMYRACES | The races of all enemy players, each race being represented as a single character. | ZP
+GAMERESULT | The result of the match, either `Win` or `Loss`. | Loss
 
 #### Time Formatting
 Specified by [this function](http://en.cppreference.com/w/cpp/chrono/c/strftime). Make sure to use the dollar sign ($) as a formatting prefix instead.
