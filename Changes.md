@@ -12,6 +12,14 @@ Enhancements:
  * Computer players are now known as `Comp` instead of their race-specific in-game names.
  * Added `%GAMERESULT%` to `save_replay`.
 
+Documentation:
+ * Documented several undocumented members and added more information to existing ones.
+ * The majority of the documentation is now compatible with VS2013's intellisense.
+ * The style of the documentation pages was flattened and is now more compact (more similar to v3).
+ * The member list at the top of the page is now simply a list (like v3).
+ * Member items in some classes are now grouped (like v3).
+ * The modules tab was added which contains the API classes in categories (like v3).
+
 Bug Fixes:
  * Removed an accidental debug string left in BWAPI::Game::getBuildLocation.
  * Fixed a buffer overflow when accessing start locations. Also fixes `DEBUG` mode for client modules.
@@ -20,6 +28,8 @@ Bug Fixes:
  * Fixed a regression where BWAPI::Game::getAPM returned incorrect values.
  * Fixed a bug where automenu failed to work with some non-english keyboard layouts.
  * Fixed a bug where BWAPI::EventType::UnitComplete events were not triggered for units after morphing.
+ * Fixed a bug in the client where `getUnitsIn*` functions failed to work correctly, causing a buffer overflow.
+ * Fixed a bug where BWAPI::UnitInterface::isStartingAttack and BWAPI::UnitInterface::isAttackFrame would return true when a unit was unloaded from a transport or when the unit's target died.
 
 BWAPI 4.1.0 Beta {#changes_410b}
 ==============================
