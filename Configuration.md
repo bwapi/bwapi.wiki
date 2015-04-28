@@ -195,3 +195,12 @@ Note: This option affects both single AND multi-player modes (for game hosts onl
 
 ### speed_override {#config-sc-speed}
 This overrides the default game speed setting and prevents bots from changing the game speed. Enabling this option causes it to take effect. The value is the number of milliseconds per frame. A negative value uses the game's default speed value.
+
+### drop_players {#config-sc-drop}
+This specifies if BWAPI should drop other players from the game when the timeout dialog reaches 0. Players usually time out when there are connection issues or their client is not responding. Setting this to OFF will cause BWAPI to wait an infinite amount of time until the player reconnects.
+
+Value | Description
+------|------------
+ON  | BWAPI will drop players from the game when they have timed out.
+OFF | BWAPI will leave the time-out dialog open and wait for the other players to reconnect.
+
