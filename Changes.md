@@ -11,6 +11,7 @@ Enhancements:
  * Added `RandomTPZ` as a race option to `bwapi.ini`.
  * Computer players are now known as `Comp` instead of their race-specific in-game names.
  * Added `%GAMERESULT%` to `save_replay`.
+ * Added the configuration option `drop_players`.
 
 Documentation:
  * Documented several undocumented members and added more information to existing ones.
@@ -19,6 +20,7 @@ Documentation:
  * The member list at the top of the page is now simply a list (like v3).
  * Member items in some classes are now grouped (like v3).
  * The modules tab was added which contains the API classes in categories (like v3).
+ * Some unnecessary and private members are now hidden.
 
 Bug Fixes:
  * Removed an accidental debug string left in BWAPI::Game::getBuildLocation.
@@ -30,6 +32,10 @@ Bug Fixes:
  * Fixed a bug where BWAPI::EventType::UnitComplete events were not triggered for units after morphing.
  * Fixed a bug in the client where `getUnitsIn*` functions failed to work correctly, causing a buffer overflow.
  * Fixed a bug where BWAPI::UnitInterface::isStartingAttack and BWAPI::UnitInterface::isAttackFrame would return true when a unit was unloaded from a transport or when the unit's target died.
+ * Fixed a bug where the first two instances in a multi-instance setup would load the same AI module.
+ * Fixed a bug where a leading space in an AI module string caused the module to fail to load.
+ * Fixed a bug where multiple AI modules surrounded by quotations would fail to load.
+ 
 
 BWAPI 4.1.0 Beta {#changes_410b}
 ==============================
