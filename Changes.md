@@ -1,8 +1,10 @@
 # Changes {#changesTop}
 [TOC]
 
-Unreleased Changes {#changes_unreleased}
+BWAPI 4.1.1 Beta {#changes_411b}
 ==============================
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.1.1-Beta)
+
 Enhancements:
  * BWAPI::Game::getAPM now returns updated values every frame instead of every second.
  * BWAPI::Game::getAPM now synchronizes with game time instead of real time.
@@ -35,6 +37,7 @@ Bug Fixes:
  * Fixed a bug where the first two instances in a multi-instance setup would load the same AI module.
  * Fixed a bug where a leading space in an AI module string caused the module to fail to load.
  * Fixed a bug where multiple AI modules surrounded by quotations would fail to load.
+ * Fixed a bug where client modules failed to correctly detect creep.
  
 
 BWAPI 4.1.0 Beta {#changes_410b}
