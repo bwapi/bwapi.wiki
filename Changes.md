@@ -207,7 +207,7 @@ BWAPI 3.7.5 (r4160) {#changes_375}
 ==============================
 release pending
 
-Note: This is a support patch with several backported changes. This is intended to be fully compatible with 3.7.4.
+*Note: This is a support patch with several backported changes. This is intended to be fully compatible with 3.7.4.*
 
 Changes:
 - Removed holiday lights.
