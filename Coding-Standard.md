@@ -4,13 +4,11 @@
 # Coding Standards {#dev-coding}
 
 ## Spacing {#dev-code-spacing}
-Spacing is important. Don't be afraid of spacing.
-
-  1. Use double-spaces instead of tabs. You should be able to convert tabs to spaces automatically in your editor's settings. Spaces will ensure that code will always be aligned correctly regardless of tab settings.
-  2. Always indent for each scope level.
-  3. Always put a space between all arithmetic, binary, and conditional operators.
-  4. Don't put a space between function names and the open parenthesis.
-  5. Put a space after a comma.
+- Use double-spaces instead of tabs. You should be able to convert tabs to spaces automatically in your editor's settings.
+- Always indent for each scope level.
+- Always put a space between all arithmetic, binary, and conditional operators.
+- Don't put a space between function names and the open parenthesis.
+- Put a space after a comma.
 
 Examples of spacing
 ~~~{.cpp}
@@ -33,9 +31,9 @@ if ( Broodwar->canMake(UnitTypes::Terran_Marine, builder) )
 ~~~
 
 ## Formatting {#dev-code-format}
-1. Use [ANSI style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces.
-2. Break up large single-line if statements to be multi-line if statements.
-3. Format constructor initializer lists as follows.
+- Use [ANSI style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces.
+- Break up large single-line if statements to be multi-line if statements.
+- Format constructor initializer lists as follows.
 
 ~~~{.cpp}
 Player::Player()
@@ -49,57 +47,98 @@ Player::Player()
 ~~~
 
 ## Naming {#dev-code-names}
-  1. Try to use meaningful names. If a variable name cannot be resolved by another project member, then the variable needs to be renamed.
-  2. In local looping scopes, single-letter variable names are generally used as follows:
-    - `b` for Bullet
-    - `f` for Force
-    - `p` for Player
-    - `r` for Region
-    - `u` for Unit
-    - `i` for iterator/index
-  3. Member variables and member function names should be in [lower camel case](http://en.wikipedia.org/wiki/CamelCase). Examples: `getUnitsInRectangle`, `wasSeenByBWAPIPlayer`.
-  4. Constants and macros should (in most cases) be in ALL CAPS. Example: `PLAYER_COUNT`
-  5. Use [upper Camel Case](http://en.wikipedia.org/wiki/CamelCase) for class names and namespaces. Do not use underscores in class names. Instead put it inside of a namespace.
-  6. Enumerations should be in [upper Camel Case](http://en.wikipedia.org/wiki/CamelCase).
+ - Use meaningful names. If a variable's purpose cannot be identified by another project member without analysing the code, then the variable needs to be renamed.
+ - In local looping scopes, single-letter variable names are generally used as follows:
+   - `b` for Bullet
+   - `f` for Force
+   - `p` for Player
+   - `r` for Region
+   - `u` for Unit
+   - `i` for iterator/index
+ - Member variables and member function names should be in [lower camel case](http://en.wikipedia.org/wiki/CamelCase). Examples: `getUnitsInRectangle`, `wasSeenByBWAPIPlayer`.
+ - Constants and macros should be in ALL CAPS and words separated by underscores. Example: `PLAYER_COUNT`
+ - Use [upper Camel Case](http://en.wikipedia.org/wiki/CamelCase) for classes, structures, enums, and namespaces.
 
 ## Hacking {#dev-code-hacking}
-  1. Offsets should be in hexadecimal, and all offsets are to be separate from the coding itself. Example: `0x00408CF0`
-  2. Avoid using inline assembly unless it is impossible to do so.
-  3. Perform version checking before making code patches, to ensure that BWAPI is compatible with all versions of Starcraft: Broodwar.
+ - Offsets must be in hexadecimal. Example: `0x00408CF0`.
+ - Offsets must be placed in `BW/offsets.h`.
+ - Avoid using inline assembly unless it is impossible to do so.
+ - Always perform version checking before making code patches, to maintain partial cross-version compatibility.
 
 ## Documentation {#dev-code-docs}
-  1. Documentation should follow [Doxygen](http://www.stack.nl/~dimitri/doxygen/) style formatting.
-  2. Use the triple slash (`///`) format to ensure that the documentation displays correctly in Microsoft Visual Studio's intellisense tooltips.
-  3. Use `@` for doxygen commands.
-  4. Use `@see` instead of `@sa` to refer to other functions or classes.
-  5. When introducing a new function, include a `@since` tag with the revision number.
-  6. Include any `@param`, `@returns`, and `@retval` where necessary.
-  7. Try to include as much details on the function as possible. Some redundancy in documentation can express clarity to users.
-  8. Include example code if possible.
-  9. Wrap lines before the 100th column.
-  10. When specifying `@param`, also specify if the argument is optional. Present an indented description on the next line, and also specify its default value if applicable.
-  11. If a piece of code is incomplete or temporary, then label it as such.
+ - Use the triple slash (`///`) format.
+ - Try to include as much details on the function as possible. Redundancy can express clarity.
+ - Include example code if possible.
+ - Wrap lines before the 100th column.
+
+### Doxygen Generation {#dev-code-docs-doxygen}
+ - Use `@` for doxygen commands.
+ - Use `@see` to refer to other functions/classes.
+ - When introducing a new function, include a `@since` tag with the version number.
+ - Include `@returns`, and `@retval` where necessary.
+ - When specifying `@param`, also specify if the argument is optional. Present an indented description on the next line, and also specify its default value if applicable.
   
-Examples of documentation
+### Intellisense Compatibility {#dev-code-docs-intellisense}
+ - Use the [summary tag](https://msdn.microsoft.com/en-us/library/ms177242.aspx) to wrap the function/class/enum description.
+ - Use the [param tag](https://msdn.microsoft.com/en-us/library/ms177235.aspx) to identify all of the parameters.
+ - Identify if an argument is optional with `(optional)` on the same line as the tag.
+ - Put parameter descriptions indented on the next line, between the tags.
+
+
+Example of documentation:
 ~~~{.cpp}
-/// Retrieves the visibility state of the Bullet.
-///
-/// @param player (optional)
-///   If this parameter is specified, then the Bullet's visibility to the given player is
-///   checked. If this parameter is omitted, then a default value of nullptr is used, which
-///   will check if the BWAPI player has vision of the Bullet.
-///
-/// @note If \c player is nullptr and Broodwar->self() is also nullptr, then the visibility of
-/// the Bullet is determined by checking if at least one other player has vision of the
-/// Bullet.
-///
-/// @returns true If the Bullet is visible to the specified player, and false otherwise.
-virtual bool isVisible(Player* player = nullptr) const = 0;
+    // <summary>Sets the size of the text for all calls to drawText following this one.</summary>
+    //
+    // <param name="size"> (optional)
+    //   The size of the text. This value is one of Text::Size::Enum. If this value is omitted,
+    //   then a default value of Text::Size::Default is used.
+    // </param>
+    //
+    // Example usage
+    // @code
+    //   void ExampleAIModule::onFrame()
+    //   {
+    //     // Centers the name of the player in the upper middle of the screen
+    //     BWAPI::Broodwar->setTextSize(BWAPI::Text::Size::Large);
+    //     BWAPI::Broodwar->drawTextScreen(BWAPI::Positions::Origin, "%c%c%s",
+    //                                     BWAPI::Text::Align_Center,
+    //                                     BWAPI::Text::Green,
+    //                                     BWAPI::Broodwar->self()->getName().c_str() );
+    //     BWAPI::Broodwar->setTextSize();   // Set text size back to default
+    //   }
+    // @endcode
+    // @see Text::Size::Enum
+    virtual void setTextSize(Text::Size::Enum size = Text::Size::Default) = 0;
 ~~~
-    
+
+~~~{.cpp}
+    /// <summary>Retrieves the region at a given position.</summary>
+    ///
+    /// <param name="x">
+    ///   The x coordinate, in pixels.
+    /// </param>
+    /// <param name="y">
+    ///   The y coordinate, in pixels.
+    /// </param>
+    ///
+    /// @returns Pointer to the Region interface at the given position.
+    /// @retval nullptr if the provided position is not valid (i.e. not within the map bounds).
+    ///
+    /// @note If the provided position is invalid, the error Errors::Invalid_Parameter is set.
+    /// @see getAllRegions, getRegion
+    virtual BWAPI::Region getRegionAt(int x, int y) const = 0;
+    /// @overload
+    BWAPI::Region getRegionAt(BWAPI::Position position) const;
+~~~
+
+(Note that there must be a third slash on every line, rather than just two depicted above)
+
+
 ## Language Features {#dev-code-lang}
-  1. Use the new `nullptr` keyword instead of `NULL`. This is to conform with the new standard.
-  2. Create move constructors if appropriate (especially when memory allocation is involved). This is to improve performance.
-  3. Use the `const` keyword where appropriate.
-  
-  
+ - Use the `nullptr` keyword instead of `NULL`.
+ - Create move constructors if appropriate.
+ - Use the `const` keyword where appropriate.
+ - Use std::array instead of C-style arrays.
+ - Use explicit enum types (preferably enum class) instead of ints.
+
+
