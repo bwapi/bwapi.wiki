@@ -33,17 +33,14 @@ if ( Broodwar->canMake(UnitTypes::Terran_Marine, builder) )
 ## Formatting {#dev-code-format}
 - Use [ANSI style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces.
 - Break up large single-line if statements to be multi-line if statements.
-- Format constructor initializer lists as follows.
+- Format constructor initializer lists as follows (so that the colon is in the same column as the commas):
 
 ~~~{.cpp}
-Player::Player()
-:unitCount(0)
-,pFirstUnit(NULL)
-,name("")
-,isWinner(false)
-{
-  // additional constructor code
-}
+  BulletImpl::BulletImpl(BW::CBullet* originalBullet, u16 _index)
+      : bwOriginalBullet(originalBullet)
+      , index(_index)
+  {
+  }
 ~~~
 
 ## Naming {#dev-code-names}
@@ -140,5 +137,6 @@ Example of documentation:
  - Use the `const` keyword where appropriate.
  - Use std::array instead of C-style arrays.
  - Use explicit enum types (preferably enum class) instead of ints.
-
+ - Use in-class member initialization.
+ - Use the keywords default, delete, override, final, etc.
 
