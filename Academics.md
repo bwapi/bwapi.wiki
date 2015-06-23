@@ -1,4 +1,6 @@
-This page contains a list of works that BWAPI has been used for in academia. (Currently not categorized)
+This page contains a list of works that BWAPI has been used for in academia (uncategorized).
+
+
 Requests to link to a paper can be made [here](https://github.com/bwapi/bwapi/issues).
 
 ## Papers/Dissertations/Reports/Projects/etc ##
