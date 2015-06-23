@@ -1,4 +1,5 @@
 This page contains a list of works that BWAPI has been used for in academia. (Currently not categorized)
+Requests to link to a paper can be made [here](https://github.com/bwapi/bwapi/issues).
 
 ## Papers/Dissertations/Reports/Projects/etc ##
   * [A Bayesian Model for Opening Prediction in RTS Games with Application to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/OpeningPrediction_proceedings.pdf)
