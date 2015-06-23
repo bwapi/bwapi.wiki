@@ -83,8 +83,8 @@ if ( Broodwar->canMake(UnitTypes::Terran_Marine, builder) )
 
 
 Examples of documentation:
-<div class="highlight highlight-cpp">
 <pre>
+~~~{.cpp}
     /// <summary>Sets the size of the text for all calls to drawText following this one.</summary>
     ///
     /// <param name="size"> (optional)
@@ -107,7 +107,8 @@ Examples of documentation:
     /// @endcode
     /// @see Text::Size::Enum
     virtual void setTextSize(Text::Size::Enum size = Text::Size::Default) = 0;
-</pre></div>
+~~~
+</pre>
 
 
 ~~~{.cpp}
