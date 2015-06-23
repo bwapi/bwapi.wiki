@@ -1,7 +1,7 @@
 # Creating a Release
 ## Building Binaries (Windows)
 ### Requirements
-* [Microsoft Visual Studio Express 2013 for Windows Desktop](http://www.microsoft.com/en-us/download/details.aspx?id=40787) *(Note: Must say __DESKTOP__)*
+* [Microsoft Visual Studio Express 2013 for Windows __Desktop__](http://www.microsoft.com/en-us/download/details.aspx?id=40787)
 * [Git](http://git-scm.com/downloads) (Ensure git is part of your PATH variable)
 
 ### Instructions
