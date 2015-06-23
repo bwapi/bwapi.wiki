@@ -83,7 +83,7 @@ if ( Broodwar->canMake(UnitTypes::Terran_Marine, builder) )
 
 
 Examples of documentation:
-~~~
+~~~{.cpp}
     /// <summary>Sets the size of the text for all calls to drawText following this one.</summary>
     ///
     /// <param name="size"> (optional)
@@ -109,7 +109,7 @@ Examples of documentation:
 ~~~
 
 
-~~~
+~~~{.cpp}
     /// <summary>Retrieves the region at a given position.</summary>
     ///
     /// <param name="x">
