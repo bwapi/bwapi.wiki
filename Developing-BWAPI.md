@@ -47,3 +47,15 @@ In order to build the installer, you must first complete the Building Binaries a
 2. Open `installer.iss`.
 3. Change the version information.
 4. Click on `Project` and go to `Compile`.
+
+
+# Versioning {#dev-version}
+BWAPI versioning is categorized as follows: `major.minor.patch [Beta]`
+
+The major version is increased when massive structural changes are being made.
+
+The minor version is increased when changes are made that would otherwise cause a module compiled for the previous version to not work correctly in some cases (known as breaking changes).
+
+The patch version is increased when any non-breaking changes are made.
+
+The `Beta` tag is appended to a major version increase until stability has been verified and the release is considered acceptable for use.
