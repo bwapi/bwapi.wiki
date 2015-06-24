@@ -5,13 +5,13 @@ BWAPI 4.1.2 {#changes_412}
 ==============================
 
 Enhancements:
- * Added BWAPI::UnitType::producesCreep. #576
- * Added BWAPI::TechType::requiredUnit. #588
+ * Added BWAPI::UnitType::producesCreep. [#576](https://github.com/bwapi/bwapi/issues/576)
+ * Added BWAPI::TechType::requiredUnit. [#588](https://github.com/bwapi/bwapi/issues/588)
  * Added BWAPI::PlayerInterface::hasUnitTypeRequirement.
 
 Bug Fixes:
  * Fixed a logic error that caused BWAPI::PlayerInterface::incompleteUnitCount to return negative values.
- * Fixed a bug that preventing @Mutalisks from morphing when a @Spire was being morphed to a @Greater_Spire. #587
+ * Fixed a bug that preventing @Mutalisks from morphing when a @Spire was being morphed to a @Greater_Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
 
 
 BWAPI 4.1.1 Beta {#changes_411b}
