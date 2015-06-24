@@ -12,7 +12,7 @@ Enhancements:
 Bug Fixes:
  * Fixed a logic error that caused BWAPI::PlayerInterface::incompleteUnitCount to return negative values.
  * Fixed a bug that preventing @Mutalisks from morphing when a @Spire was being morphed to a @Greater_Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
-
+ * Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as @Marines. [#586](https://github.com/bwapi/bwapi/issues/586)
 
 BWAPI 4.1.1 Beta {#changes_411b}
 ==============================
@@ -258,6 +258,9 @@ Bug Fixes (4.1.1 Beta):
 - Fixed a bug where Unit::isStartingAttack and Unit::isAttackFrame would return true when a unit was unloaded from a transport or when the unit's target died.
 - Fixed a bug where client modules failed to correctly detect creep.
 - Fixed a bug where BWAPI::Unit::exists() returned true in onUnitDestroy for client modules.
+
+Bug Fixes (4.1.2):
+- Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as @Marines.
 
 BWAPI 3.7.4 (r4160) {#changes_374}
 ==============================
