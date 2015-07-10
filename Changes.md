@@ -11,7 +11,7 @@ Enhancements:
 
 Bug Fixes:
  * Fixed a logic error that caused BWAPI::PlayerInterface::incompleteUnitCount to return negative values.
- * Fixed a bug that preventing @Mutalisks from morphing when a @Spire was being morphed to a @Greater_Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
+ * Fixed a bug that prevented @Mutalisks from morphing when a @Spire was being morphed to a @Greater_Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
  * Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as @Marines. [#586](https://github.com/bwapi/bwapi/issues/586)
 
 BWAPI 4.1.1 Beta {#changes_411b}
