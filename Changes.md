@@ -4,11 +4,14 @@
 BWAPI 4.1.2 {#changes_412}
 ==============================
 
+Documentation:
+  * The sidebar navigation was removed. It is often buggy and not necessary.
+  * The wiki pages are no longer aggregated into the documentation.
+
 Enhancements:
  * Added BWAPI::UnitType::producesCreep. [#576](https://github.com/bwapi/bwapi/issues/576)
  * Added BWAPI::TechType::requiredUnit. [#588](https://github.com/bwapi/bwapi/issues/588)
  * Added BWAPI::PlayerInterface::hasUnitTypeRequirement.
- * The documentation layout was altered. It is now faster and more mobile friendly.
  * Added BWAPI::UnitType::buildsWhat. [#460](https://github.com/bwapi/bwapi/issues/460)
 
 Bug Fixes:
