@@ -12,7 +12,7 @@ Enhancements:
  * Added BWAPI::UnitType::producesCreep. [#576](https://github.com/bwapi/bwapi/issues/576)
  * Added BWAPI::TechType::requiredUnit. [#588](https://github.com/bwapi/bwapi/issues/588)
  * Added BWAPI::PlayerInterface::hasUnitTypeRequirement.
- * Added BWAPI::UnitType::buildsWhat. [#460](https://github.com/bwapi/bwapi/issues/460)
+ * Added BWAPI::UnitType::buildsWhat, BWAPI::UnitType::researchesWhat, BWAPI::UnitType::upgradesWhat. [#460](https://github.com/bwapi/bwapi/issues/460)
 
 Bug Fixes:
  * Fixed a logic error that caused BWAPI::PlayerInterface::incompleteUnitCount to return negative values.
