@@ -1,5 +1,6 @@
 BWAPI 4.1.2
 ==============================
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
 
 Documentation:
   * The sidebar navigation was removed. It is often buggy and not necessary.
@@ -220,7 +221,7 @@ Bug Fixes:
 
 BWAPI 3.7.5 (r4160)
 ==============================
-release pending
+[release](https://github.com/bwapi/bwapi/releases/tag/v3.7.5)
 
 *Note: This is a support patch with several backported changes. This is intended to be fully compatible with 3.7.4.*
 
