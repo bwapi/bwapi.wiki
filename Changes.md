@@ -1,7 +1,6 @@
-# Changes {#changesTop}
-[TOC]
+# Changes 
 
-BWAPI 4.1.2 {#changes_412}
+BWAPI 4.1.2 
 ==============================
 
 Documentation:
@@ -9,17 +8,17 @@ Documentation:
   * The wiki pages are no longer aggregated into the documentation.
 
 Enhancements:
- * Added BWAPI::UnitType::producesCreep. [#576](https://github.com/bwapi/bwapi/issues/576)
- * Added BWAPI::TechType::requiredUnit. [#588](https://github.com/bwapi/bwapi/issues/588)
- * Added BWAPI::PlayerInterface::hasUnitTypeRequirement.
- * Added BWAPI::UnitType::buildsWhat, BWAPI::UnitType::researchesWhat, BWAPI::UnitType::upgradesWhat. [#460](https://github.com/bwapi/bwapi/issues/460)
+ * Added UnitType::producesCreep. [#576](https://github.com/bwapi/bwapi/issues/576)
+ * Added TechType::requiredUnit. [#588](https://github.com/bwapi/bwapi/issues/588)
+ * Added PlayerInterface::hasUnitTypeRequirement.
+ * Added UnitType::buildsWhat, UnitType::researchesWhat, UnitType::upgradesWhat. [#460](https://github.com/bwapi/bwapi/issues/460)
 
 Bug Fixes:
- * Fixed a logic error that caused BWAPI::PlayerInterface::incompleteUnitCount to return negative values.
- * Fixed a bug that prevented @Mutalisks from morphing when a @Spire was being morphed to a @Greater_Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
- * Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as @Marines. [#586](https://github.com/bwapi/bwapi/issues/586)
+ * Fixed a logic error that caused PlayerInterface::incompleteUnitCount to return negative values.
+ * Fixed a bug that prevented Mutalisks from morphing when a Spire was being morphed to a Greater Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
+ * Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as Marines. [#586](https://github.com/bwapi/bwapi/issues/586)
 
-BWAPI 4.1.1 Beta {#changes_411b}
+BWAPI 4.1.1 Beta 
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.1.1-Beta)
 
@@ -57,7 +56,7 @@ Bug Fixes:
  * Fixed a bug where client modules failed to correctly detect creep.
  * Fixed a bug where BWAPI::UnitInterface::exists() returned true in onUnitDestroy for client modules.
 
-BWAPI 4.1.0 Beta {#changes_410b}
+BWAPI 4.1.0 Beta 
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.1.0-Beta)
 
@@ -107,7 +106,7 @@ Bug Fixes:
  * Fixed a bug where BWAPI::Unit::isAttacking would always return true for units that are holding position (and have attacked something at least once).
  * Fixed a bug where BWAPI::Unit::isAttacking would always return false for the @Goliath and @SiegeTank.
 
-BWAPI 4.0.1 Beta (r4453) {#changes_401b}
+BWAPI 4.0.1 Beta (r4453) 
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.0.1-Beta)
 
@@ -129,7 +128,7 @@ Bug Fixes:
  * Fixed a regression that prevented the client/server setup from communicating.
 
 
-BWAPI 4.0.0 Beta (r4350) {#changes_400b}
+BWAPI 4.0.0 Beta (r4350) 
 ==============================
 General Changes:
  * All BWAPI projects have been upgraded to use Microsoft Visual C++ 2010 Express.
@@ -221,7 +220,7 @@ Bug Fixes:
  * Fixed a bug where key enum values were incorrectly mapped for `Game::getKeyState`.
  * Fixed a bug that allowed multiple instances of the BWAPI DLL to be injected into Broodwar, which could cause compatibility issues.
 
-BWAPI 3.7.5 (r4160) {#changes_375}
+BWAPI 3.7.5 (r4160) 
 ==============================
 release pending
 
@@ -267,7 +266,7 @@ Bug Fixes (4.1.1 Beta):
 Bug Fixes (4.1.2):
 - Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as @Marines.
 
-BWAPI 3.7.4 (r4160) {#changes_374}
+BWAPI 3.7.4 (r4160) 
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v3.7.4)
 
@@ -285,7 +284,7 @@ Bug Fixes:
  * Fixed a bug that prevented auto-menu "join game by name" from functioning.
 
 
-BWAPI 3.7.3 (r4111) {#changes_373}
+BWAPI 3.7.3 (r4111) 
 ==============================
 Bug Fixes:
  * Fixed a bug where `UnitTypes::maxUnitHeight` was returning the max unit width instead.
@@ -300,7 +299,7 @@ Bug Fixes:
  * Fixed an issue where shared memory would require high level permissions such as administrator. The permission requirement should now be reduced.
 
 
-BWAPI 3.7.2 (r4025) {#changes_372}
+BWAPI 3.7.2 (r4025) 
 ==============================
 Changes:
  * The exception filter now informs of `NULL` Broodwar pointers when the game crashes, making it more informative.
@@ -316,7 +315,7 @@ Bug Fixes:
  * Fixed an issue where BWAPI would allocate a huge amount of unused shared memory.
 
 
-BWAPI 3.7.1 (r4000) {#changes_371}
+BWAPI 3.7.1 (r4000) 
 ==============================
 Changes:
  * Complete map information is now available when the game ends, so that bots may view post-game information.
@@ -332,7 +331,7 @@ Bug Fixes:
  * Fixed a bug where non-existent client bullets were not handled properly. 
 
 
-BWAPI 3.7 (3969) {#changes_370}
+BWAPI 3.7 (3969) 
 ==============================
 Changes:
  * `Unload`, `Unload_All`, and `Unload_All_Position` now return `false` when the location specified is unwalkable.
@@ -389,7 +388,7 @@ Bug Fixes:
  * Partially restored WINE compatibility through a workaround that disables BWAPI's Server functionality using the new config option `shared_memory`.
 
 
-BWAPI 3.6.1 (r3769) {#changes_361}
+BWAPI 3.6.1 (r3769) 
 ==============================
 
 Changes:
@@ -409,7 +408,7 @@ Bug Fixes:
  * Fixed a regression where Archon Warp and Dark Archon Meld always returned an error. 
 
 
-BWAPI 3.6 (r3745) {#changes_360}
+BWAPI 3.6 (r3745) 
 ==============================
 
 Changes:
@@ -457,7 +456,7 @@ Bug Fixes:
  * Fixed a bug where a unit's clientInfo was not reset to `NULL` in a new game.
 
 
-BWAPI 3.5.4 (r3597) {#changes_354}
+BWAPI 3.5.4 (r3597) 
 ==============================
 
 Bug Fixes:
@@ -468,21 +467,21 @@ Bug Fixes:
  * Fixed an issue where text sent by the player near the end of the match (specifically when BWAPI was defeated) would be carried over to the next game. 
 
 
-BWAPI 3.5.3 (r3589) {#changes_353}
+BWAPI 3.5.3 (r3589) 
 ==============================
 
 Bug Fixes:
  * Fixed an issue/regression where auto-menu would spawn or hide units in replays depending on the selected auto-menu game type.
 
 
-BWAPI 3.5.2 (r3586) {#changes_352}
+BWAPI 3.5.2 (r3586) 
 ==============================
 
 Bug Fixes:
  * Fixed an issue/regression where auto-menu failed to work for replays. 
 
 
-BWAPI 3.5.1 (r3584) {#changes_351}
+BWAPI 3.5.1 (r3584) 
 ==============================
 
 Bug Fixes:
@@ -490,7 +489,7 @@ Bug Fixes:
  * Fixed a bug/regression that caused replays to crash.
 
 
-BWAPI 3.5 (r3577) {#changes_350}
+BWAPI 3.5 (r3577) 
 ==============================
 
 Changes:
@@ -562,7 +561,7 @@ Bug Fixes:
  * Fixed a bug where two or more instances could conflict and crash when saving LastReplay. 
 
 
-BWAPI Beta 3.4 (r3347) {#changes_340b}
+BWAPI Beta 3.4 (r3347) 
 ==============================
 
 Changes:
@@ -622,7 +621,7 @@ Bug Fixes:
  * Fixed a BWAPI Client crash that involved passing a `NULL` parameter to `Player::isAlly` and `Player::isEnemy`.
 
 
-BWAPI Beta 3.3 (r3163) {#changes_330b}
+BWAPI Beta 3.3 (r3163) 
 ==============================
 
 Changes:
@@ -681,7 +680,7 @@ Bug Fixes:
  * Fixed a bug where restarting the game wouldn't work correctly for BWAPI client programs. 
 
 
-BWAPI Beta 3.2 (r2917) {#changes_320b}
+BWAPI Beta 3.2 (r2917) 
 ==============================
 
 Changes:
@@ -710,7 +709,7 @@ Bug Fixes:
  * Fix an issue where the neutral player was not being processed correctly. 
 
 
-BWAPI Beta 3.1.1 (r2864) {#changes_311b}
+BWAPI Beta 3.1.1 (r2864) 
 ==============================
 
 Changes:
@@ -742,7 +741,7 @@ Bug fixes:
  * Fix an issue where hasPath failed at cliff edges. 
     
 
-BWAPI Beta 3.1 (r2796) {#changes_310b}
+BWAPI Beta 3.1 (r2796) 
 ==============================
 
 The following features have been altered:
@@ -785,25 +784,25 @@ Bug fixes:
  * Fixed an issue that would reselect the user's unit every time BWAPI performed an action. Reduces APM by 1/3. 
     
 
-BWAPI Beta 3.0.3 (r2639) {#changes_303b}
+BWAPI Beta 3.0.3 (r2639) 
 ==============================
 
 Fixed a bug with BWAPI's frame 0 accessibility where BWTA would not identify base locations when run on the client.
 
 
-BWAPI Beta 3.0.2 (r2635) {#changes_302b}
+BWAPI Beta 3.0.2 (r2635) 
 ==============================
 
 Fixed order of UnitDiscover/UnitEvade events.
 
 
-BWAPI Beta 3.0.1 (r2630) {#changes_301b}
+BWAPI Beta 3.0.1 (r2630) 
 ==============================
 
 Fixed order of events/callbacks. 
 
 
-BWAPI Beta 3.0 (r2627) {#changes_300b}
+BWAPI Beta 3.0 (r2627) 
 ==============================
 
 The internal implementation of the Unit class has been refactored to optimize performance for the client-server architecture.
@@ -977,7 +976,7 @@ Bug fixes:
  * Fixed a bug where Unit::isBeingHealed wouldn't work. Now returns true for Terran units that are being healed or repaired. 
 
 
-BWAPI Beta 2.8 (r2422) {#changes_280b}
+BWAPI Beta 2.8 (r2422) 
 ==============================
 
 Added menu automation - you can now automatically start replays and games with no manual user interaction.
@@ -1048,13 +1047,13 @@ Bug Fixes:
  * Fixed a bug where Game::enableFlag would not work when called from a client process. 
 
 
-BWAPI Beta 2.7.2 (r2239) {#changes_272b}
+BWAPI Beta 2.7.2 (r2239) 
 ==============================
 
 Fixed a bug in GameImpl::spriteToUnit which caused the game to crash every once in a while.
 
 
-BWAPI Beta 2.7.1 (r2224) {#changes_271b}
+BWAPI Beta 2.7.1 (r2224) 
 ==============================
 
 AIs can now connect from another process using BWAPIClient.lib.
@@ -1128,14 +1127,14 @@ Bug Fixes:
  * Fixed a bug where UnitType::maxAirHits would return 0 for Terran Goliath. 
     
 
-BWAPI Beta 2.6.1 (r1914) {#changes_261b}
+BWAPI Beta 2.6.1 (r1914) 
 ==============================
 
  * Added Unit::getID - returns a unique ID for the unit.
  * Fixed a crash inadvertently introduced in BWAPI Beta 2.6 related to the new mouse and key state functionality. 
     
 
-BWAPI Beta 2.6 (r1910) {#changes_260b}
+BWAPI Beta 2.6 (r1910) 
 ==============================
 
  * Added Unit::getLarva - returns a set of 0, 1, 2, or 3 larva units that have spawned from the given Hatchery, Lair, or Hive.
@@ -1168,7 +1167,7 @@ Bug fixes:
  * Fixed a bug where Unit::getTrainingQueue would return and empty list when called on a Terran Nuclear Missile Silo training a Terran Nuclear Missile. 
 
 
-BWAPI Beta 2.5 (r1830) {#changes_250b}
+BWAPI Beta 2.5 (r1830) 
 ==============================
 
  * Added a logging option to bwapi.ini - by default it is set to off.
@@ -1184,7 +1183,7 @@ BWAPI Beta 2.5 (r1830) {#changes_250b}
  * Fixed a bug where chat messages in multiplayer games would either appear garbled or not show at all. 
 
 
-BWAPI Beta 2.4 (r1689) {#changes_240b}
+BWAPI Beta 2.4 (r1689) 
 ==============================
 
  * Added AttackType class, however this won't be of much use until the Attack class is implemented (which will let AI Modules "see" projectiles, bullets, psi storms, lurker attacks, etc).
@@ -1223,7 +1222,7 @@ Bug fixes:
  * Fixed UnitType::topSpeed, Unit::getVelocityX, and Unit::getVelocityY. Everything should now be in pixels per frame. 
 
 
-BWAPI Beta 2.3 (r1610) {#changes_230b}
+BWAPI Beta 2.3 (r1610) 
 ==============================
 
  * bwapi.ini file no longer accepts curly brace definitions. 
@@ -1314,7 +1313,7 @@ Other changes:
  * Increased speed of multiplayer menus. 
 
 
-BWAPI Beta 2.2 (r1491) {#changes_220b}
+BWAPI Beta 2.2 (r1491) 
 ==============================
 
 The following functions have been added:
@@ -1381,7 +1380,7 @@ Other changes:
  * BWAPI no longer crashes on replays. 
 
 
-BWAPI Beta 2.1 (r1416) {#changes_210b}
+BWAPI Beta 2.1 (r1416) 
 ==============================
 
  * Fixed a bug that produced phantom marines. An internal unit set in BWAPI
@@ -1391,7 +1390,7 @@ BWAPI Beta 2.1 (r1416) {#changes_210b}
     may have also caused Broodwar to crash.
 
 
-BWAPI Beta 2 (r1400) {#changes_200b}
+BWAPI Beta 2 (r1400) 
 ==============================
 
 The following functions have been added:
