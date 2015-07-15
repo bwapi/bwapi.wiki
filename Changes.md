@@ -241,8 +241,6 @@ Bug Fixes (4.1.0 Beta):
 - Fixed a major bug that could cause crashes or produce undefined results on larger maps when using BWAPI::Game::hasPath or BWAPI::Game::getRegion.
 - Fixed a crash when retrieving the name of a force in BWAPIClient.
 - Fixed a bug where BWAPI::Unit::isAttacking would always return false for the @Goliath and @SiegeTank.
-- Fixed a bug where auto_menu caused a second multi-instance client to redownload a map that already existed.
-- Fixed a bug where auto_menu attempted to start a game before map downloads could be processed.
 - Fixed a bug that prevented client modules from connecting to BWAPI as non-administrators.
 - Fixed a bug that caused crashes when running consecutive games.
 - Fixed BWAPI::Game::sendText in the BWAPI Client.
