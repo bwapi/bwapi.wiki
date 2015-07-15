@@ -6,10 +6,10 @@ Documentation:
   * The wiki pages are no longer aggregated into the documentation.
 
 Enhancements:
- * Added UnitType::producesCreep. [#576](https://github.com/bwapi/bwapi/issues/576)
- * Added TechType::requiredUnit. [#588](https://github.com/bwapi/bwapi/issues/588)
- * Added PlayerInterface::hasUnitTypeRequirement.
- * Added UnitType::buildsWhat, UnitType::researchesWhat, UnitType::upgradesWhat. [#460](https://github.com/bwapi/bwapi/issues/460)
+ * Added [UnitType::producesCreep](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#a3be07b66641bcd3dea5835744740a31b). [#576](https://github.com/bwapi/bwapi/issues/576)
+ * Added [TechType::requiredUnit](http://bwapi.github.io/class_b_w_a_p_i_1_1_tech_type.html#aad63f4a1d4a6c49e03d9fcff0e39317a). [#588](https://github.com/bwapi/bwapi/issues/588)
+ * Added [PlayerInterface::hasUnitTypeRequirement](http://bwapi.github.io/class_b_w_a_p_i_1_1_player_interface.html#af1bbbc518426ad4119f52549548a8c91).
+ * Added [UnitType::buildsWhat](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#ac4788db47d3b6cb0d0015aadf783a50c), [UnitType::researchesWhat](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#a29837af5ff38205e6cf88bead59316be), [UnitType::upgradesWhat](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#ac40e09f4131c0046be4972e2dbf98f0e). [#460](https://github.com/bwapi/bwapi/issues/460)
 
 Bug Fixes:
  * Fixed a logic error that caused PlayerInterface::incompleteUnitCount to return negative values.
