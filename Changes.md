@@ -12,9 +12,9 @@ Enhancements:
  * Added [UnitType::buildsWhat](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#ac4788db47d3b6cb0d0015aadf783a50c), [UnitType::researchesWhat](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#a29837af5ff38205e6cf88bead59316be), [UnitType::upgradesWhat](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_type.html#ac40e09f4131c0046be4972e2dbf98f0e). [#460](https://github.com/bwapi/bwapi/issues/460)
 
 Bug Fixes:
- * Fixed a logic error that caused PlayerInterface::incompleteUnitCount to return negative values.
- * Fixed a bug that prevented Mutalisks from morphing when a Spire was being morphed to a Greater Spire. [#587](https://github.com/bwapi/bwapi/issues/587)
- * Fixed a bug where client modules would include a set of inaccessible units which incorrectly identify as Marines. [#586](https://github.com/bwapi/bwapi/issues/586)
+ * Fixed a logic error that caused [PlayerInterface::incompleteUnitCount](http://bwapi.github.io/class_b_w_a_p_i_1_1_player_interface.html#a03c0ccd4319cdcbf4b83a8af2ee94ef5) to return negative values.
+ * Fixed a bug that prevented [Mutalisks](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a1aa461824613ce86a8896027590bbb01) from morphing when a [Spire](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a6da0d8c81764b3205d7e04763805aa1e) was being morphed to a [Greater Spire](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#ac3b9dbf9c99382dbfc1967d100367f46). [#587](https://github.com/bwapi/bwapi/issues/587)
+ * Fixed a bug where client modules would include a set of inaccessible units which incorrectly identified as [Marines](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#afdd1eb3e3e948529e0910281d0026d7c). [#586](https://github.com/bwapi/bwapi/issues/586)
 
 BWAPI 4.1.1 Beta
 ==============================
