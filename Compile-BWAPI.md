@@ -1,7 +1,7 @@
 # Creating a Release
 ## Building Binaries (Windows)
 ### Requirements
-* [Microsoft Visual Studio Express 2013 for Windows __Desktop__](http://www.microsoft.com/en-us/download/details.aspx?id=40787)
+* [Microsoft Visual Studio Express 2013 for Windows __Desktop__](https://www.visualstudio.com/downloads/download-visual-studio-vs)
 * [Git](http://git-scm.com/downloads) (Ensure git is part of your PATH variable)
 
 ### Instructions
@@ -33,6 +33,16 @@ In order to build the installer, you must first complete the Building Binaries a
 3. Change the version information.
 4. Click on `Project` and go to `Compile`.
 
+# Server/Full Stack Setup
+These are the steps to compile EVERYTHING. You typically don't need to do this, unless you're working on all of the components. Usually you can leave the installer compilation to the BWAPI build server.
+
+1. [Install Microsoft Visual Studio Express 2013 for Windows __Desktop__](https://www.visualstudio.com/downloads/download-visual-studio-vs)
+2. [Install Microsoft Build Tools 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40760) (?)
+2. Download the [Cygwin Installer](https://cygwin.com/install.html)
+3. Run the following command on the Cygwin installer: `setup-x86_64.exe -q -P git cppcheck doxygen graphviz bash pngcrush`
+4. [Install Java](https://java.com/en/download/)
+5. [Install Inno Setup](http://www.jrsoftware.org/isdl.php#stable)
+6. Add the location of msbuild, Cygwin `/bin`, Java, and Inno Setup to your PATH variable
 
 # Versioning
 BWAPI versioning is categorized as follows: `major.minor.patch [Beta]`
