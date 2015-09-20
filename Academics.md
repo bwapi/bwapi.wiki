@@ -1,9 +1,11 @@
-This page contains a list of works that BWAPI has been used for in academia (uncategorized).
+This page contains the involvement of BWAPI in academia.
 
-
-Requests to link to a paper can be made [here](https://github.com/bwapi/bwapi/issues).
+## Universities Involved with BWAPI
+See [BWAI Universities](http://wiki.teamliquid.net/starcraft/Category:BWAI_Universities).
 
 ## Papers/Dissertations/Reports/Projects/etc ##
+Requests to link to a paper can be made [here](https://github.com/bwapi/bwapi/issues).
+
   * [A Bayesian Model for Opening Prediction in RTS Games with Application to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/OpeningPrediction_proceedings.pdf)
   * [A Bayesian Model for Plan Recognition in RTS Games applied to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/AIIDE_11_RC1.pdf)
   * [A Bayesian Model for RTS Units Control applied to StarCraft](http://emotion.inrialpes.fr/people/synnaeve/index_files/BayesianUnit.pdf)
@@ -46,6 +48,7 @@ Requests to link to a paper can be made [here](https://github.com/bwapi/bwapi/is
   * [Learning From Demonstration in a Game Environment](http://www.wpi.edu/Pubs/E-project/Available/E-project-042612-100620/unrestricted/MQP_Paper_Final.pdf)
   * [Learning Probabilistic Behavior Models in Real-time Strategy Games](http://web.engr.oregonstate.edu/~tgd/publications/aiide2011-starcraft-model.pdf)
   * [Learning to play Starcraft with Case-based Reasoning: Investigating issues in large-scale case-based planning](http://urn.kb.se/resolve?urn=urn:nbn:no:ntnu:diva-18720)
+  * [Making and Acting on Predictions in StarCraft: Brood War](http://publications.lib.chalmers.se/records/fulltext/203120/203120.pdf)
   * [Maximization of the Resource Production in RTS Games Through Stochastic Search and Planning](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6378074&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6378074)
   * [Micromanagement in StarCraft using Potential Fields tuned with a Multi- Objective Genetic Algorithm](http://urn.kb.se/resolve?urn=urn:nbn:no:ntnu:diva-18809)
   * [Multi-Agent Potential Field Based Architectures for Real-Time Strategy Game Bots](http://www.bth.se/tek/jhg.nsf/bilagor/JHG_PhD_Thesis_CR2_pdf/$file/JHG.PhD.Thesis.CR2.pdf)
