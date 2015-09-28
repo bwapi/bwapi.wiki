@@ -43,14 +43,3 @@ These are the steps to compile EVERYTHING. You typically don't need to do this, 
 4. [Install Java](https://java.com/en/download/)
 5. [Install Inno Setup](http://www.jrsoftware.org/isdl.php#stable)
 6. Add the location of msbuild, Cygwin `/bin`, Java, and Inno Setup to your PATH variable
-
-# Versioning
-BWAPI versioning is categorized as follows: `major.minor.patch [Beta]`
-
-The major version is increased when massive structural changes are being made.
-
-The minor version is increased when changes are made that would otherwise cause a module compiled for the previous version to not work correctly in some cases (known as breaking changes).
-
-The patch version is increased when any non-breaking changes are made.
-
-The `Beta` tag is appended to a major version increase until stability has been verified and the release is considered acceptable for use.
