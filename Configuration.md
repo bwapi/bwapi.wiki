@@ -2,6 +2,20 @@
 [TOC]
 
 The configuration file `bwapi.ini` found under `Starcraft/bwapi-data/` can be used to configure various options in BWAPI.
+The options are key=value pairs, and the keys are grouped into sections, for example, the key `lan_mode` is in the section `auto_menu`.
+
+# Overriding {#config-overriding}
+It is possible to override the `bwapi.ini` settings by starting Starcraft with environment variables named in the following manner:
+
+Section   | Key      | Value    | Environment variable override
+----------|----------|----------|------------------------------
+ai        | ai       | bot.dll  | BWAPI_CONFIG_AI__AI=bot.dll
+auto_menu | lan_mode | Local PC | BWAPI_CONFIG_AUTO_MENU__LAN_MODE=Local PC
+`section` | `key`    | `value`  | BWAPI_CONFIG_`SECTION`__`KEY`=`value`
+* Upper case section and key.
+* Double underscores between section and key.
+
+Additionally, it's possible to override which bwapi.ini file to use altogether with the `BWAPI_CONFIG_INI` environment variable.
 
 # Configuration Settings {#config-main}
 ## ai {#config-ai}
@@ -34,7 +48,7 @@ Value | Description
 ------|------------
 FIRST | Use the first character in the list.
 WAIT  | Wait for the user to select a character.
-`name`| Use the character with the given `name`. Create if it doesn't exist.
+`name`| Use the character with the given `name`. Create it if it doesn't exist.
 
 ### pause_dbg {#config-auto-pausedbg}
 Value | Description
@@ -213,4 +227,3 @@ Value | Description
 ------|------------
 ON  | BWAPI will drop players from the game when they have timed out.
 OFF | BWAPI will leave the time-out dialog open and wait for the other players to reconnect.
-
