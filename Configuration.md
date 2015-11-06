@@ -108,6 +108,9 @@ Default | Uses the value specified by `enemy_race`.
 ### game_type {#config-auto-gametype}
 Selects the desired game type from the dropdown menu. Can be any of the values found in GameTypes, provided that value is visible in the dropdown menu.
 
+### game_type_extra {#config-auto-gametypeextra}
+Some game types have an extra dropdown menu, the value specified here will be selected from that dropdown. e.g. `3 vs 1`
+
 ### save_replay {#config-auto-savereplay}
 Specifies the file to write when automatically saving a replay file at the end of a match. May contain environment variables and date formatting strings.
 
