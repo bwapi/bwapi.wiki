@@ -29,6 +29,13 @@ SINGLE_PLAYER | Automates the navigation to a single-player game.
 LAN | Automates the navigation to a specific multi-player mode chosen by the `lan_mode` option.
 BATTLE_NET | Automates the navigation to Battle.net. Beyond that this feature is non-functional.
 
+### character_name {#config-auto-charactername}
+Value | Description
+------|------------
+FIRST | Use the first character in the list.
+WAIT  | Wait for the user to select a character.
+`name`| Use the character with the given `name`. Create if it doesn't exist.
+
 ### pause_dbg {#config-auto-pausedbg}
 Value | Description
 ------|------------
