@@ -23,3 +23,6 @@ Various venues host remote competitive AI competitions that allow developers fro
 4. Issue Tracker: [https://github.com/bwapi/bwapi/issues](https://github.com/bwapi/bwapi/issues)
 5. IRC Channel: [http://webchat.freenode.net/?channels=BWAPI](Freenode #BWAPI)
 6. Forums: [http://www.broodwarai.com/forums/](http://www.broodwarai.com/forums/)
+
+# Related Projects {#ulink-related-projects}
+1. BWEM (Terain Analyzer) [http://bwem.sourceforge.net/index.html](http://bwem.sourceforge.net/index.html)
