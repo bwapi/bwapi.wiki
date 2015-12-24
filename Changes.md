@@ -20,7 +20,7 @@ Other Changes:
   * Renamed `Race::getCenter` to `Race::getResourceDepot`. [#621](https://github.com/bwapi/bwapi/issues/621)
   * The installer is now two pages shorter. [#599](https://github.com/bwapi/bwapi/issues/599)
   * BWAPI binaries copied to the Starcraft folder are now included in the installation directory. [#615](https://github.com/bwapi/bwapi/issues/615)
-  * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.** This value is only updated when the client/server bridge actually changes.
+  * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.**
   * Added `UnitType::isSuccessorOf` for aiding upgrade/research checks that are compatible with morphable Zerg structures.
 
 Bug Fixes:
