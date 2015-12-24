@@ -6,7 +6,7 @@ Documentation Changes:
   * File sizes significantly reduced.
   * Load times improved.
   * Now mobile-friendly.
-  * Compatible with online language translation to ignore code snippets.
+  * Compatible with online language translation to ignore code snippets. [#602](https://github.com/bwapi/bwapi/issues/602)
   * Now in HTML5.
 
 Config Changes:
@@ -14,13 +14,12 @@ Config Changes:
   * BWAPI now uses the directory of the Starcraft instance it is attached to, instead of the installer location.
   * The config file options can now be overridden by environment variables.
   * Added the `character_name` config option for auto-menu, which will select a specific character file.
-  * 
 
 Other Changes:
-  * The `PositionOrUnit` class was removed.
-  * Renamed `Race::getCenter` to `Race::getResourceDepot`.
-  * The installer is now two pages shorter.
-  * BWAPI binaries copied to the Starcraft folder are now included in the installation directory.
+  * The `PositionOrUnit` class was removed. [#632](https://github.com/bwapi/bwapi/issues/632)
+  * Renamed `Race::getCenter` to `Race::getResourceDepot`. [#621](https://github.com/bwapi/bwapi/issues/621)
+  * The installer is now two pages shorter. [#599](https://github.com/bwapi/bwapi/issues/599)
+  * BWAPI binaries copied to the Starcraft folder are now included in the installation directory. [#615](https://github.com/bwapi/bwapi/issues/615)
   * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.** This value is only updated when the client/server bridge actually changes.
   * Added `UnitType::isSuccessorOf` for aiding upgrade/research checks that are compatible with morphable Zerg structures.
 
@@ -31,7 +30,7 @@ Bug Fixes:
   * Fixed a bug where [UnitInterface::getInterceptors](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#ac82db1117bd554f99324b077dbbe8b04) was empty for an enemy carrier with visible [interceptors](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a43b8ae80514d87adbbeb45c1ffa74f38).
   * Fixed a bug where [UnitInterface::getSpiderMineCount](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#a1392e2607da947af8bb6731856dbe8ae) returned 0 for enemy [vultures](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a37569808faa97408c7a86f30c46aa1ac). [#638](https://github.com/bwapi/bwapi/issues/638)
   * Fixed access issues for determining which enemy [larvae](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a30167e04ab1bf2e89cc91085f08f6f5c) belong to which [hatchery](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a9dd8fad5da92ccf6a9488a6b984d6f4f).
-  * Fixed several [Zerg](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_races.html#ad34de4d5faa0d1703a174337fc36ab97) upgrades when attempting to upgrade them from a building that has morphed (i.e. [Greater Spire](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#ac3b9dbf9c99382dbfc1967d100367f46)).
+  * Fixed several [Zerg](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_races.html#ad34de4d5faa0d1703a174337fc36ab97) upgrades when attempting to upgrade them from a building that has morphed (i.e. [Greater Spire](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#ac3b9dbf9c99382dbfc1967d100367f46)). [#612](https://github.com/bwapi/bwapi/issues/612)
 
 BWAPI 4.1.2
 ==============================
