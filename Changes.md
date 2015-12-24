@@ -17,7 +17,7 @@ Config Changes:
   * 
 
 Other Changes:
-  * The `PositionOrUnit` class was removed due to complications in implicit conversions, and the burden it played on wrapper generators to bring BWAPI to other languages.
+  * The `PositionOrUnit` class was removed.
   * Renamed `Race::getCenter` to `Race::getResourceDepot`.
   * The installer is now two pages shorter.
   * BWAPI binaries copied to the Starcraft folder are now included in the installation directory.
