@@ -1,3 +1,38 @@
+BWAPI 4.2.0
+==============================
+(in progress)
+
+Documentation Changes:
+  * File sizes significantly reduced.
+  * Load times improved.
+  * Now mobile-friendly.
+  * Compatible with online language translation to ignore code snippets.
+  * Now in HTML5.
+
+Config Changes:
+  * Added the `game_type_extra` config option for auto-menu, which allows setting the game sub-type, which is different for specific game types.
+  * BWAPI now uses the directory of the Starcraft instance it is attached to, instead of the installer location.
+  * The config file options can now be overridden by environment variables.
+  * Added the `character_name` config option for auto-menu, which will select a specific character file.
+  * 
+
+Other Changes:
+  * The `PositionOrUnit` class was removed due to complications in implicit conversions, and the burden it played on wrapper generators to bring BWAPI to other languages.
+  * Renamed `Race::getCenter` to `Race::getResourceDepot`.
+  * The installer is now two pages shorter.
+  * BWAPI binaries copied to the Starcraft folder are now included in the installation directory.
+  * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.** This value is only updated when the client/server bridge actually changes.
+  * Added `UnitType::isSuccessorOf` for aiding upgrade/research checks that are compatible with morphable Zerg structures.
+
+Bug Fixes:
+  * Fixed a bug where Warbringer always had a scarab count of 0.
+  * Fixed a bug where UnitInterface::getInterceptorCount returned 0 for enemy carriers. #638
+  * Fixed a bug where UnitInterface::getScarabCount returned 0 for enemy reavers. #638
+  * Fixed a bug where UnitInterface::getInterceptors was empty for an enemy carrier with visible interceptors. #638
+  * Fixed a bug where UnitInterface::getSpiderMineCount returned 0 for enemy vultures. #638
+  * Fixed access issues for determining which enemy larvae belong to which hatchery.
+  * Fixed several Zerg upgrades when attempting to upgrade them from a building that has morphed (i.e. Greater Spire).
+
 BWAPI 4.1.2
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.1.2)
