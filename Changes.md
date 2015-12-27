@@ -22,6 +22,7 @@ Other Changes:
   * BWAPI binaries copied to the Starcraft folder are now included in the installation directory. [#615](https://github.com/bwapi/bwapi/issues/615)
   * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.**
   * Added `UnitType::isSuccessorOf` for aiding upgrade/research checks that are compatible with morphable Zerg structures.
+  * Made the behaviour of [UnitInterface::hasPath](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#a4acd3ecf2ee17298f9d1dc269cbb3781) more lenient, to account for some edge cases involving unit pathing. [#515](https://github.com/bwapi/bwapi/issues/515)
 
 Bug Fixes:
   * Fixed a bug where [UnitInterface::getScarabCount](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#af8984174b579641f537263ab3481c715) always returned 0 for [Warbringer](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a7a1fbd9f9133f327a4bc1434bc874c53).
