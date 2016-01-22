@@ -71,6 +71,7 @@ Strategy Games with Answer Set Programming](http://agents.fel.cvut.cz/~certicky/
   * [Stochastic Search and Planning for Maximization of Resource Production in RTS Games](http://elrond.informatik.tu-freiberg.de/papers/WorldComp2012/ICA4503.pdf)
   * [Strategic reasoning in complex domains: A comparative survey on scientific AI techniques to improve real-time strategy game AI](http://igitur-archive.library.uu.nl/student-theses/2012-0621-200638/UUindex.html)
   * [Terrain Analysis in Real-Time Strategy Games: An Integrated Approach to Choke Point Detection and Region Decomposition](http://www.aaai.org/ocs/index.php/AIIDE/AIIDE10/paper/viewFile/2114/2563)
+  * [Towards Automatic StarCraft Strategy Generation Using Genetic Programming](http://geneura.ugr.es/~pgarcia/papers/2015/cig2015.pdf)
   * [Uma Proposta de Modelagem para uso do Aprendizado por Reforço na Definição de Táticas de Combate em Jogos de Estratégia em Tempo Real](http://www.sbgames.org/sbgames2012/proceedings/papers/computacao/comp-short_22.pdf)
   * [Using Automated Replay Annotation for Case-Based Planning in Games](http://users.soe.ucsc.edu/~bweber/pubs/iccbr-cg.pdf)
   * [Using Genetic Programming to evolve an AI for StarCraft](http://medieteknik.bth.se/fou/cuppsats.nsf/all/69362f6bce4dcc5fc1257a350047d98a/$file/BTH2012Bistr%C3%B6m.pdf)
