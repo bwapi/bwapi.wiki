@@ -22,9 +22,12 @@ Various venues host remote competitive AI competitions that allow developers fro
 3. Repository: [https://github.com/bwapi/bwapi](https://github.com/bwapi/bwapi)
 4. Issue Tracker: [https://github.com/bwapi/bwapi/issues](https://github.com/bwapi/bwapi/issues)
 5. IRC Channel: [http://webchat.freenode.net/?channels=BWAPI](Freenode #BWAPI)
-6. Forums: [http://www.broodwarai.com/forums/](http://www.broodwarai.com/forums/)
+6. Forums: -
 
 # Related Projects {#ulink-related-projects}
 1. BWTA2 (Terrain Analyzer) [https://bitbucket.org/auriarte/bwta2](https://bitbucket.org/auriarte/bwta2)
 2. BWEM (Terrain Analyzer) [http://bwem.sourceforge.net/index.html](http://bwem.sourceforge.net/index.html)
 3. BWTA (Terrain Analyzer)[https://code.google.com/p/bwta/](https://code.google.com/p/bwta/)
+
+# Support for other programming languages
+1. Ruby [https://github.com/tinco/bwapi_ruby](https://github.com/tinco/bwapi_ruby)
