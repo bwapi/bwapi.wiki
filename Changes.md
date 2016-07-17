@@ -14,6 +14,7 @@ Config Changes:
   * BWAPI now uses the directory of the Starcraft instance it is attached to, instead of the installer location.
   * The config file options can now be overridden by environment variables.
   * Added the `character_name` config option for auto-menu, which will select a specific character file.
+  * The `race` can now be comma separated to apply different races to each instance in a multi-instance setup.
 
 Other Changes:
   * The `PositionOrUnit` class was removed. [#632](https://github.com/bwapi/bwapi/issues/632)
@@ -23,6 +24,7 @@ Other Changes:
   * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.**
   * Added `UnitType::isSuccessorOf` for aiding upgrade/research checks that are compatible with morphable Zerg structures.
   * Made the behaviour of [UnitInterface::hasPath](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#a4acd3ecf2ee17298f9d1dc269cbb3781) more lenient, to account for some edge cases involving unit pathing. [#515](https://github.com/bwapi/bwapi/issues/515)
+  * **BWAPI now uses Microsoft Visual C++ 2015.** [#641](https://github.com/bwapi/bwapi/issues/641)
 
 Bug Fixes:
   * Fixed a bug where [UnitInterface::getScarabCount](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#af8984174b579641f537263ab3481c715) always returned 0 for [Warbringer](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a7a1fbd9f9133f327a4bc1434bc874c53).
@@ -32,6 +34,10 @@ Bug Fixes:
   * Fixed a bug where [UnitInterface::getSpiderMineCount](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#a1392e2607da947af8bb6731856dbe8ae) returned 0 for enemy [vultures](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a37569808faa97408c7a86f30c46aa1ac). [#638](https://github.com/bwapi/bwapi/issues/638)
   * Fixed access issues for determining which enemy [larvae](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a30167e04ab1bf2e89cc91085f08f6f5c) belong to which [hatchery](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a9dd8fad5da92ccf6a9488a6b984d6f4f).
   * Fixed several [Zerg](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_races.html#ad34de4d5faa0d1703a174337fc36ab97) upgrades when attempting to upgrade them from a building that has morphed (i.e. [Greater Spire](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#ac3b9dbf9c99382dbfc1967d100367f46)). [#612](https://github.com/bwapi/bwapi/issues/612)
+  * Fixed a bug where [Regionset::getUnits](https://bwapi.github.io/class_b_w_a_p_i_1_1_regionset.html#acedbb98f235e875eca5f6152ca4eecd5) always returned an empty set.
+  * Fixed an issue that prevented the **Local PC** mode from working correctly in Windows 10. [#614](https://github.com/bwapi/bwapi/issues/614)
+  * Fixed a bug in the installer which failed to set the Starcraft directory correctly if it wasn't found initially. [#611](https://github.com/bwapi/bwapi/issues/611)
+  * **Fixed a bug that prevented BWAPI from being injected by Chaoslauncher in WINE.** [#598](https://github.com/bwapi/bwapi/issues/598)
 
 BWAPI 4.1.2
 ==============================
