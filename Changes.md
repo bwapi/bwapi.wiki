@@ -1,6 +1,6 @@
 BWAPI 4.2.0
 ==============================
-(in progress)
+(in progress, as of [671a67](https://github.com/bwapi/bwapi/commit/671a6757deb0d06378948bdbad429cea479e188d))
 
 Documentation Changes:
   * File sizes significantly reduced.
@@ -16,15 +16,19 @@ Config Changes:
   * Added the `character_name` config option for auto-menu, which will select a specific character file.
   * The `race` can now be comma separated to apply different races to each instance in a multi-instance setup.
 
-Other Changes:
+API Changes:
   * The `PositionOrUnit` class was removed. [#632](https://github.com/bwapi/bwapi/issues/632)
   * Renamed `Race::getCenter` to `Race::getResourceDepot`. [#621](https://github.com/bwapi/bwapi/issues/621)
-  * The installer is now two pages shorter. [#599](https://github.com/bwapi/bwapi/issues/599)
-  * BWAPI binaries copied to the Starcraft folder are now included in the installation directory. [#615](https://github.com/bwapi/bwapi/issues/615)
   * Added `BWAPI::CLIENT_VERSION` and `Game::getClientVersion`. **This prevents client/server rejection on a revision mismatch.** [#301](https://github.com/bwapi/bwapi/issues/301)
   * Added `UnitType::isSuccessorOf` for aiding upgrade/research checks that are compatible with morphable Zerg structures.
   * Made the behaviour of [UnitInterface::hasPath](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#a4acd3ecf2ee17298f9d1dc269cbb3781) more lenient, to account for some edge cases involving unit pathing. [#515](https://github.com/bwapi/bwapi/issues/515)
+  * Added `Game::getRandomSeed`. [#659](https://github.com/bwapi/bwapi/issues/659)
+
+Other Changes:
+  * The installer is now two pages shorter. [#599](https://github.com/bwapi/bwapi/issues/599)
+  * BWAPI binaries copied to the Starcraft folder are now included in the installation directory. [#615](https://github.com/bwapi/bwapi/issues/615)
   * **BWAPI now uses Microsoft Visual C++ 2015.** [#641](https://github.com/bwapi/bwapi/issues/641)
+  * The default installation directory was changed from `Program Files` to the `Users` directory.
 
 Bug Fixes:
   * Fixed a bug where [UnitInterface::getScarabCount](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html#af8984174b579641f537263ab3481c715) always returned 0 for [Warbringer](http://bwapi.github.io/namespace_b_w_a_p_i_1_1_unit_types.html#a7a1fbd9f9133f327a4bc1434bc874c53).
@@ -38,6 +42,11 @@ Bug Fixes:
   * Fixed an issue that prevented the **Local PC** mode from working correctly in Windows 10. [#614](https://github.com/bwapi/bwapi/issues/614)
   * Fixed a bug in the installer which failed to set the Starcraft directory correctly if it wasn't found initially. [#611](https://github.com/bwapi/bwapi/issues/611)
   * **Fixed a bug that prevented BWAPI from being injected by Chaoslauncher in WINE.** [#598](https://github.com/bwapi/bwapi/issues/598)
+
+Regressions:
+In preparation for new Starcraft patches.
+  * Exiting DirectIP and Local PC modes will return to the main menu instead of the network screen.
+  * The [sound](https://github.com/bwapi/bwapi/wiki/Configuration#sound) override option no longer works if BWAPI is injected _after_ Starcraft is already running (in that case use the [nosound](https://github.com/bwapi/bwapi/wiki/Commands#command-line-options) command line option).
 
 BWAPI 4.1.2
 ==============================
