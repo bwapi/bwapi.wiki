@@ -43,8 +43,7 @@ Bug Fixes:
   * Fixed a bug in the installer which failed to set the Starcraft directory correctly if it wasn't found initially. [#611](https://github.com/bwapi/bwapi/issues/611)
   * **Fixed a bug that prevented BWAPI from being injected by Chaoslauncher in WINE.** [#598](https://github.com/bwapi/bwapi/issues/598)
 
-Regressions:
-In preparation for new Starcraft patches.
+Regressions (preparation for new StarCraft patches):
   * Exiting DirectIP and Local PC modes will return to the main menu instead of the network screen.
   * The [sound](https://github.com/bwapi/bwapi/wiki/Configuration#sound) override option no longer works if BWAPI is injected _after_ Starcraft is already running (in that case use the [nosound](https://github.com/bwapi/bwapi/wiki/Commands#command-line-options) command line option).
 
