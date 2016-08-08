@@ -1,10 +1,7 @@
-# Commands {#commands}
-[TOC]
-
-# BWAPI Commands {#cmd-bwapi}
+# BWAPI Commands
 The following commands were established by BWAPI and are not a part of the original game.
 
-## Release Commands {#cmd-release}
+## Release Commands
 This list contains commands that are available in both `RELEASE` and `DEBUG` modes.
 
 | Command       | Description
@@ -19,7 +16,7 @@ This list contains commands that are available in both `RELEASE` and `DEBUG` mod
 | `/grid`       | Toggles the display of the tile grid.
 | `/fps`        | Toggles the FPS display.
 
-## Debug Commands {#cmd-debug}
+## Debug Commands
 This list contains commands that are only available in `DEBUG` mode.
 
 | Command      | Description
@@ -31,7 +28,7 @@ This list contains commands that are only available in `DEBUG` mode.
 | `/resize`    | Sets the unfinished resolution hack display resolution to 1280x720.
 | `/test`      | Used by developers for testing various things.
 
-## Hotkeys {#hotkeys}
+## Hotkeys
 | Hotkey        | Description
 |:--------------|:-----
 | `ALT + ENTER` | Toggles the display between windowed mode and fullscreen mode.
@@ -39,10 +36,10 @@ This list contains commands that are only available in `DEBUG` mode.
 | `CTRL`        | When held down while resizing the window in Windowed Mode, it will maintain its original aspect ratio of 4:3.
 
 
-# StarCraft Commands {#cmd-starcraft}
+# StarCraft Commands
 The following commands are a part of the original game StarCraft: BroodWar and are left unchanged by BWAPI.
 
-## Cheat Codes {#cheats}
+## Cheat Codes
 This list contains cheat codes that were already part of StarCraft. They can only be used in Single Player games. The 'player' refers to the only human player in single player games.
 
 | Command                       | Description
@@ -65,7 +62,7 @@ This list contains cheat codes that were already part of StarCraft. They can onl
 | `ophelia`                     | Allows the player to start a specific campaign map immediately. After entering this command, type the campaign id, i.e. `xprotoss1`, `terran2`, etc.
 | `radio free zerg`             | Plays the hidden Zerg song. Must play as the Zerg in BroodWar.
 
-## Replay Commands {#cmd-replay}
+## Replay Commands
 The following commands only work when watching a replay. The show commands enable a leaderboard that shows a given statistic for every player in the game.
 
 | Command                        | Description
@@ -84,7 +81,7 @@ The following commands only work when watching a replay. The show commands enabl
 | `/replay show score user`      | Shows the custom score.
 | `/replay hide`                 | Hides the leaderboard.
 
-## Command Line Options {#cmd-cmdline}
+## Command Line Options
 The following commands can be passed to StarCraft: BroodWar via command-line.
 In addition to these, any cheat codes, specifically the `ophelia` level skipping code, can also be passed to the command line to start the game in that level.
 
