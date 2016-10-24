@@ -64,6 +64,7 @@ Strategy Games with Answer Set Programming](http://agents.fel.cvut.cz/~certicky/
   * [Reinforcement Learning for the StarCraft RealTime Strategy Game](http://www.cs.york.ac.uk/library/proj_files/2012/MScComp/lc925/FinalReport-lizhouChen.pdf)
   * [Representing Uncertainty in RTS Games](http://skemman.is/stream/get/1946/10688/26112/1/MSc.pdf)
   * [Research and Application of Bounded Rationality Model Used in Game Intelligent Decision-Making](http://www.eshukan.com/upfiles/jwz/20120319114648411.pdf)
+  * [Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games](http://aaai.org/ocs/index.php/AIIDE/AIIDE16/paper/view/13998)
   * [SCAIL: An integrated Starcraft AI System](http://geneura.ugr.es/cig2012/papers/paper103.pdf)
   * [Spatial Distribution through Swarm Behavior on a Military Group in the Starcraft Video Game](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6119010)
   * [Special Tactics: a Bayesian Approach to Tactical Decision-making](http://emotion.inrialpes.fr/people/synnaeve/index_files/SpecialTactics.pdf)
