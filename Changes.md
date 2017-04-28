@@ -1,6 +1,6 @@
 BWAPI 4.2.0
 ==============================
-(in progress, as of [671a67](https://github.com/bwapi/bwapi/commit/671a6757deb0d06378948bdbad429cea479e188d))
+(in progress, as of [a38c1cc52e5cf4dc3453843b521a24cb4eb949b3](https://github.com/bwapi/bwapi/commit/a38c1cc52e5cf4dc3453843b521a24cb4eb949b3))
 
 Documentation Changes:
   * File sizes significantly reduced.
@@ -27,7 +27,7 @@ API Changes:
 Other Changes:
   * The installer is now two pages shorter. [#599](https://github.com/bwapi/bwapi/issues/599)
   * BWAPI binaries copied to the Starcraft folder are now included in the installation directory. [#615](https://github.com/bwapi/bwapi/issues/615)
-  * **BWAPI now uses Microsoft Visual C++ 2015.** [#641](https://github.com/bwapi/bwapi/issues/641)
+  * **BWAPI now uses Microsoft Visual C++ 2017.** [#641](https://github.com/bwapi/bwapi/issues/641)
   * The default installation directory was changed from `Program Files` to the `Users` directory.
 
 Bug Fixes:
@@ -42,6 +42,9 @@ Bug Fixes:
   * Fixed an issue that prevented the **Local PC** mode from working correctly in Windows 10. [#614](https://github.com/bwapi/bwapi/issues/614)
   * Fixed a bug in the installer which failed to set the Starcraft directory correctly if it wasn't found initially. [#611](https://github.com/bwapi/bwapi/issues/611)
   * **Fixed a bug that prevented BWAPI from being injected by Chaoslauncher in WINE.** [#598](https://github.com/bwapi/bwapi/issues/598)
+  * Fixed a bug that returned Melee attacks instead of Missile attacks for Zerg Hydralisks. [#692](https://github.com/bwapi/bwapi/issues/692)
+  * Fixed an issue where enemy scanner sweep scans were not accessible. Note that the visibility of the scan is approximate and not accurate. [#478](https://github.com/bwapi/bwapi/issues/478)
+  * Fixed a bug that prevented the use of absolute paths for replay filenames. [#667](https://github.com/bwapi/bwapi/issues/667)
 
 Regressions (preparation for new StarCraft patches):
   * Exiting DirectIP and Local PC modes will return to the main menu instead of the network screen.
