@@ -1,6 +1,6 @@
 BWAPI 4.2.0
 ==============================
-(in progress, as of [a38c1cc52e5cf4dc3453843b521a24cb4eb949b3](https://github.com/bwapi/bwapi/commit/a38c1cc52e5cf4dc3453843b521a24cb4eb949b3))
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.2.0)
 
 Documentation Changes:
   * File sizes significantly reduced.
