@@ -1,1 +1,1 @@
-[Java and C++ Tutorials on the SSCAIT Website](http://sscaitournament.com/index.php?action=tutorial)
+* [Java and C++ Tutorials on the SSCAIT Website](http://sscaitournament.com/index.php?action=tutorial)
