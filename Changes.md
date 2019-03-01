@@ -1,3 +1,27 @@
+BWAPI 4.3.0
+==============================
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.3.0)
+
+Documentation changes:
+  * Clarified values from unit type `acceleration()` and `turnRadius()` [160bfd0](https://github.com/bwapi/bwapi/commit/160bfd0eec35bd298b468624abb2cf05032d4a90) and added example values [8074f4f](https://github.com/bwapi/bwapi/commit/8074f4f9e4498dafb4f14ca54523a574524ae176)
+  * Clarified unit type `turnRadius()` [f41dafd](https://github.com/bwapi/bwapi/commit/f41dafd9a24824d1512f51280834788f4241fe1e)
+  * Reworded incorrect description of unit type `haltDistance()` [fb35f41](https://github.com/bwapi/bwapi/commit/fb35f412c0d574d04df8ba8041e306298c688ed3)
+  * Clarified splash damage radii and percentages [08e31e1](https://github.com/bwapi/bwapi/commit/08e31e1561eb32ff79ca8e17d5fdfcb1a9de55e5)
+  * Clarified that `PlayerInterface::weaponDamageCooldown()` returns the ground weapon cooldown [c5b3ce6](https://github.com/bwapi/bwapi/commit/c5b3ce6dd9adbf511d78041d57e79e90b7d5afb9)
+
+API Changes:
+  * `UnitInterface::getEnergy()` no longer returns the energy of enemy units, as this information is not shown in the in-game UI [10093b1](https://github.com/bwapi/bwapi/commit/10093b164e15b4924737602466c4178974859208)
+  * Disable the targeting of invisible units on frame 0 to avoid information leaks. [9852c71](https://github.com/bwapi/bwapi/pull/812/commits/9852c7112dcd324beb7e25fb8ca676b8ab679472)
+
+Other changes:
+  * Latency compensation is rewritten from scratch with turn size awareness. [#783](https://github.com/bwapi/bwapi/pull/783)
+  * Added `[Release|Debug]_NoCopy` configurations for BWAPILib and other projects which could be used outside of BWAPI itself (bots, libraries etc). This allows for automatic rebuild of these files when BWAPI or your compiler updates [#786](https://github.com/bwapi/bwapi/pull/786)
+
+Bug fixes:
+  * Fixed a desync issue for clients to fail to expand to bases with blocking minerals (commonly island bases) [958825f](https://github.com/bwapi/bwapi/commit/958825fc44669cbb8b6f1eddb4e7ef345d55430f)
+  * Fixed a desync issue for clients to not have `isParticipating()` set and not being able to detect game observers [cc34b3f](https://github.com/bwapi/bwapi/commit/cc34b3ff08d0ae2537e83c7478554d43a74c2d17)
+  * Fiexed a division by 0 bug causing the game to crash on consecutive multiplayer games if you have the config value `speed_override` set to `0` [acc9214](https://github.com/bwapi/bwapi/pull/741/commits/acc92140a2613d78b2b5f61b3869c56befbacd69)
+
 BWAPI 4.2.0
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.2.0)
