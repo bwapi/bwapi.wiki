@@ -20,7 +20,8 @@ Other changes:
 Bug fixes:
   * Fixed a desync issue for clients to fail to expand to bases with blocking minerals (commonly island bases) [958825f](https://github.com/bwapi/bwapi/commit/958825fc44669cbb8b6f1eddb4e7ef345d55430f)
   * Fixed a desync issue for clients to not have `isParticipating()` set and not being able to detect game observers [cc34b3f](https://github.com/bwapi/bwapi/commit/cc34b3ff08d0ae2537e83c7478554d43a74c2d17)
-  * Fiexed a division by 0 bug causing the game to crash on consecutive multiplayer games if you have the config value `speed_override` set to `0` [acc9214](https://github.com/bwapi/bwapi/pull/741/commits/acc92140a2613d78b2b5f61b3869c56befbacd69)
+  * Fixed a division by 0 bug causing the game to crash on consecutive multiplayer games if you have the config value `speed_override` set to `0` [acc9214](https://github.com/bwapi/bwapi/pull/741/commits/acc92140a2613d78b2b5f61b3869c56befbacd69)
+  * Fixed Windows XP crash introduced with 4.2.0 [4a9ad9c](https://github.com/bwapi/bwapi/commit/4a9ad9cf95e70cd6d021d10e91c6cc25fdd84830)
 
 BWAPI 4.2.0
 ==============================
