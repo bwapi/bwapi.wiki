@@ -1,3 +1,20 @@
+BWAPI 4.4.0
+==============================
+[release](https://github.com/bwapi/bwapi/releases/tag/v4.4.0)
+Documentation changes:
+  * Changed broken code sample at `getRegion()` [b61db9f](https://github.com/bwapi/bwapi/commit/b61db9f6a0331c8d357f3427d50875fd037c3d41)
+
+API Changes:
+  * Client bots are now timed [4a98429](https://github.com/bwapi/bwapi/commit/4a984290cf6aa6f05ebcbdcd4a094ffceb57f6e9)
+  * `getBuildUnit()` now returns the building building a given unit, not just the other way around [a4e8697](https://github.com/bwapi/bwapi/commit/a4e8697fa22471af56c3fabde953f663c57ac336)
+  * Bots now receive messages sent in their windows even when `BWAPI::Flag::UserInput` is disabled, they can decide themselves if they want to act on it. [23d6b82](https://github.com/bwapi/bwapi/commit/23d6b82e1c4fd79e28f904bb134a22bd69e78a25)
+
+Bug fixes:
+  * Fixed isBuildable with some doodads which change a different flag internally [7639925](https://github.com/bwapi/bwapi/commit/76399251ae556f123e12d185006be82503b3dabb)
+  * Incorrect value of `BWAPI::Colors::Orange` adjusted [3d23135](https://github.com/bwapi/bwapi/commit/3d2313560588a48fe17e4920497fc6bb3f8d0cf4)
+  * Fixed `getApproxDistance()`, now behaves like it does in OpenBW [99dd204](https://github.com/bwapi/bwapi/commit/99dd204c5d4bea85f1abcd4fc8c4394b50821353)
+  * `RANDOM` map iteration actually random. Can also be seeded using `seed_override` [ca4a230](https://github.com/bwapi/bwapi/commit/ca4a23002d9e14eeb3c4847f457a6a5529f4f27a)
+
 BWAPI 4.3.0
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.3.0)
