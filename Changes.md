@@ -1,6 +1,7 @@
 BWAPI 4.4.0
 ==============================
 [release](https://github.com/bwapi/bwapi/releases/tag/v4.4.0)
+
 Documentation changes:
   * Changed broken code sample at `getRegion()` [b61db9f](https://github.com/bwapi/bwapi/commit/b61db9f6a0331c8d357f3427d50875fd037c3d41)
 
