@@ -68,6 +68,7 @@ Strategy Games with Answer Set Programming](http://agents.fel.cvut.cz/~certicky/
   * [SCAIL: An integrated Starcraft AI System](http://geneura.ugr.es/cig2012/papers/paper103.pdf)
   * [Spatial Distribution through Swarm Behavior on a Military Group in the Starcraft Video Game](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6119010)
   * [Special Tactics: a Bayesian Approach to Tactical Decision-making](http://emotion.inrialpes.fr/people/synnaeve/index_files/SpecialTactics.pdf)
+  * [Standard Economic Models in Nonstandard Settings – StarCraft: Brood War](https://ieeexplore.ieee.org/document/8490444)
   * [StarPlanner: Demonstrating the use of planning in a video game](http://pekalicious.com/starplanner/report/peikidis.pdf)
   * [Stochastic Search and Planning for Maximization of Resource Production in RTS Games](http://elrond.informatik.tu-freiberg.de/papers/WorldComp2012/ICA4503.pdf)
   * [Strategic reasoning in complex domains: A comparative survey on scientific AI techniques to improve real-time strategy game AI](http://igitur-archive.library.uu.nl/student-theses/2012-0621-200638/UUindex.html)
