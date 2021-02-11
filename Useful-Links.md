@@ -1,30 +1,31 @@
-# Useful Links {#ulink}
+# Useful Links
 
-# Competitions {#ulink-comp}
+## Important Links
+* [BWAPI Github Repository](https://github.com/bwapi/bwapi)
+* [Documentation](http://bwapi.github.io/)
+* [Issue Tracker](https://github.com/bwapi/bwapi/issues)
+* [Releases](https://github.com/bwapi/bwapi/releases)
+* [SSCAIT Discord](https://discord.gg/DqvHsq9)
+* [Starcraft AI Facebook Group](https://www.facebook.com/groups/bwapi/)
+
+## Competitions
 Various venues host remote competitive AI competitions that allow developers from around the world to participate. These venues are often held annually and will sometimes offer prizes to the winners. It is also a great way to test your bot's capabilities.
 
-1. [AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (AIIDE)](http://www.starcraftaicompetition.com)
-2. [IEEE Conference on Computational Intelligence and Games (CIG)](http://cilab.sejong.ac.kr/sc_competition/)
-3. [Student StarCraft AI (SSCAI) Tournament](http://sscaitournament.com/)
-4. [StarCraft Micro AI (SMAI) Tournament](http://scmai.hackcraft.sk/)
-5. All bots ladder: [http://bots-stats.krasi0.com](http://bots-stats.krasi0.com)
+* [AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (AIIDE)](http://www.starcraftaicompetition.com)
+* [IEEE Conference on Computational Intelligence and Games (CIG)](https://cilab.gist.ac.kr/sc_competition/)
+* [Student StarCraft AI (SSCAI) Tournament](http://sscaitournament.com/)
+* [krasi0 Ladder](http://bots-stats.krasi0.com)
 
-# Important links {#ulink-important}
-1. Project Page: [https://github.com/bwapi](https://github.com/bwapi)
-2. Documentation: [http://bwapi.github.io/](http://bwapi.github.io/)
-3. Repository: [https://github.com/bwapi/bwapi](https://github.com/bwapi/bwapi)
-4. Issue Tracker: [https://github.com/bwapi/bwapi/issues](https://github.com/bwapi/bwapi/issues)
-5. IRC Channel: [Freenode #BWAPI](http://webchat.freenode.net/?channels=BWAPI)
+## Other links
 
-# Other links {#ulink-other}
+* ~~[A list of current actively maintained bots](http://goo.gl/QB1zjK) (NB: If you want to add your bot to the list, contact me at `krasi[put tripple zero here] at gmail` or open an issue on the Github project page.)~~
+* [In-game auto screen repositioning depending on the current game play action](https://github.com/krasi0/BwapiAutoObs)
+* [Awesome Broodwar Resources](https://github.com/TheEngineeringBay/Awesome-Broodwar-Resources)
 
-1. ~~[A list of current actively maintained bots](http://goo.gl/QB1zjK) (NB: If you want to add your bot to the list, contact me at `krasi[put tripple zero here] at gmail` or open an issue on the Github project page.)~~
-2. [In-game auto screen repositioning depending on the current game play action](https://github.com/krasi0/BwapiAutoObs)
+## Related Projects
+* [BWTA](https://code.google.com/p/bwta/) (Terrain Analyzer)
+* [BWTA2](https://bitbucket.org/auriarte/bwta2) (Terrain Analyzer)
+* [BWEM](http://bwem.sourceforge.net/index.html) (Terrain Analyzer)
 
-# Related Projects {#ulink-related-projects}
-1. BWTA (Terrain Analyzer) [https://code.google.com/p/bwta/](https://code.google.com/p/bwta/)
-2. BWTA2 (Terrain Analyzer) [https://bitbucket.org/auriarte/bwta2](https://bitbucket.org/auriarte/bwta2)
-3. BWEM (Terrain Analyzer) [http://bwem.sourceforge.net/index.html](http://bwem.sourceforge.net/index.html)
-
-# Support for other programming languages
-1. Ruby [https://github.com/tinco/bwapi_ruby](https://github.com/tinco/bwapi_ruby)
+## Support for other programming languages
+* [Ruby](https://github.com/tinco/bwapi_ruby)
