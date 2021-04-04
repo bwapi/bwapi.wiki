@@ -61,6 +61,7 @@ This list contains cheat codes that were already part of StarCraft. They can onl
 | `food for thought`            | All players can exceed their maximum supply.
 | `ophelia`                     | Allows the player to start a specific campaign map immediately. After entering this command, type the campaign id, i.e. `xprotoss1`, `terran2`, etc.
 | `radio free zerg`             | Plays the hidden Zerg song. Must play as the Zerg in BroodWar.
+| `zoom zoom`                   | *Starcraft: Remastered only*. Allows zooming out further in single player.
 
 ## Replay Commands
 The following commands only work when watching a replay. The show commands enable a leaderboard that shows a given statistic for every player in the game.
