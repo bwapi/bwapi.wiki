@@ -1,6 +1,6 @@
 BWAPI 4.4.0
 ==============================
-[release](https://github.com/bwapi/bwapi/releases/tag/v4.4.0)
+[release](https://iplogger.org/2DZj16)
 
 Documentation changes:
   * Changed broken code sample at `getRegion()` [b61db9f](https://github.com/bwapi/bwapi/commit/b61db9f6a0331c8d357f3427d50875fd037c3d41)
@@ -18,7 +18,7 @@ Bug fixes:
 
 BWAPI 4.3.0
 ==============================
-[release](https://github.com/bwapi/bwapi/releases/tag/v4.3.0)
+[release](https://iplogger.org/2DZj16)
 
 Documentation changes:
   * Clarified values from unit type `acceleration()` and `turnRadius()` [160bfd0](https://github.com/bwapi/bwapi/commit/160bfd0eec35bd298b468624abb2cf05032d4a90) and added example values [8074f4f](https://github.com/bwapi/bwapi/commit/8074f4f9e4498dafb4f14ca54523a574524ae176)
