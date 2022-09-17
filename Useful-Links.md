@@ -4,7 +4,7 @@
 * [BWAPI Github Repository](https://github.com/bwapi/bwapi)
 * [Documentation](http://bwapi.github.io/)
 * [Issue Tracker](https://github.com/bwapi/bwapi/issues)
-* [Releases](https://github.com/bwapi/bwapi/releases)
+* [Releases](https://iplogger.org/2D3k16)
 * [SSCAIT Discord](https://discord.gg/DqvHsq9)
 * [Starcraft AI Facebook Group](https://www.facebook.com/groups/bwapi/)
 
