@@ -17,8 +17,6 @@ Various venues host remote competitive AI competitions that allow developers fro
 * [krasi0 Ladder](http://bots-stats.krasi0.com)
 
 ## Other links
-
-* ~~[A list of current actively maintained bots](http://goo.gl/QB1zjK) (NB: If you want to add your bot to the list, contact me at `krasi[put tripple zero here] at gmail` or open an issue on the Github project page.)~~
 * [In-game auto screen repositioning depending on the current game play action](https://github.com/krasi0/BwapiAutoObs)
 * [Awesome Broodwar Resources](https://github.com/TheEngineeringBay/Awesome-Broodwar-Resources)
 
