@@ -1,5 +1,3 @@
-# Useful Links
-
 ## Important Links
 * [BWAPI Github Repository](https://github.com/bwapi/bwapi)
 * [Documentation](http://bwapi.github.io/)
